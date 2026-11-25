@@ -1,0 +1,58 @@
+{
+  "language": "sl",
+  "domain": "food",
+  "domain_logic": {
+    "food": {
+      "threshold": 50,
+      "bias": 25,
+      "triggers": {
+        "sestavine": 40,
+        "hranilna vrednost": 50,
+        "maščobe": 25,
+        "od tega nasičene": 30,
+        "ogljikovi hidrati": 25,
+        "od tega sladkorji": 25,
+        "beljakovine": 25,
+        "soli": 20,
+        "energija": 30,
+        "liker": 20,
+        "pelinkovec": 50,
+        "fižol": 60,
+        "fižola": 60
+      },
+      "conditional_triggers": {
+        "sestavine": {
+          "bonus": 50,
+          "ancillaries_or": ["100g", "kcal", "kj", "mascobe", "sladkorji", "beljakovine", "sol"]
+        },
+        "kava": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "pražena",
+            "mleta",
+            "mešanica",
+            "zrna",
+            "instantna",
+            "espresso",
+            "moka"
+          ]
+        }
+      }
+    }
+  },
+  "industrial_technical_triggers": {
+    "food_indicators": [
+      "paniranje", "predhodno ocvrto", "hitro zamrznjeno", "ribje meso", "v zamrzovalniku",
+      "toplotno obdelajte", "toplotno obdelati", "velja do", "zaprto", "sklicna št",
+      "hladilniku", "kontrolirani atmosferi", "brez glutena"
+    ]
+  },
+  "contextual_matrices": [
+    {
+      "umbrella_brand": "JA!",
+      "boosts": [
+        { "keywords": ["moka", "sol", "mleko", "olje"], "target_domain": "food", "bonus": 50 }
+      ]
+    }
+  ]
+}

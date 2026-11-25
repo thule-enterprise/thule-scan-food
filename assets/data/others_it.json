@@ -1,0 +1,819 @@
+{
+  "domain_logic": {
+    "books": {
+      "threshold": 60,
+      "triggers": {
+        "isbn": 80,
+        "mondadori": 40,
+        "editore": 35,
+        "editrice": 40,
+        "il castello": 50,
+        "giunti editore": 50,
+        "giunti": 50,
+        "cairo": 40,
+        "gribaudo": 50,
+        "keybook": 50,
+        "purviance": 50,
+        "cucchiaio d'argento": 50,
+        "bibbia del": 40,
+        "romanzi": 30,
+        "romanzo": 60,
+        "enciclopedia": 40,
+        "periodici": 25,
+        "periodico": 25,
+        "collana": 35,
+        "fantascienza": 60,
+        "edition": 30,
+        "capitoli": 50,
+        "bestseller": 50,
+        "saggistica": 50,
+        "narrativa": 50,
+        "pubblicato da": 40,
+        "ristampa": 40,
+        "indice dei nomi": 40,
+        "illustrato": 30,
+        "volume": 30,
+        "pagine": 30,
+        "copertina flessibile": 65,
+        "copertina rigida": 65,
+        "brossura": 60,
+        "formato tascabile": 60
+      },
+      "conditional_triggers": {}
+    },
+    "media": {
+      "threshold": 60,
+      "triggers": {
+        "beethoven": 50,
+        "mozart": 50,
+        "siae": 100,
+        "s.i.a.e": 100,
+        "vietato il noleggio": 90,
+        "blu-ray": 70,
+        "dvd": 60,
+        "teatro alla scala": 70,
+        "opera lirica": 60,
+        "filarmonica": 60,
+        "disco d'oro": 50,
+        "disco di platino": 50
+      },
+      "conditional_triggers": {
+        "film": {
+          "bonus": 70,
+          "ancillaries_or": ["regia", "sceneggiatura", "protagonista", "doppiaggio", "interpreti"]
+        },
+        "stagione": {
+          "bonus": 65,
+          "ancillaries_or": ["episodi", "puntate", "miniserie", "collezione"]
+        },
+        "album": {
+          "bonus": 65,
+          "ancillaries_or": ["elenco tracce", "elenco brani", "discografia", "rimasterizzato", "ristampa"]
+        },
+        "concerto": {
+          "bonus": 60,
+          "ancillaries_or": ["solista", "orchestra", "violino", "pianoforte", "direttore"]
+        },
+        "orchestra": {
+          "bonus": 65,
+          "ancillaries_or": ["sinfonia", "soprano", "tenore", "baritono", "coro", "compositore"]
+        },
+        "gioco": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "ps5", "ps4", "ps3", "xbox", "nintendo", "switch", "atari", "pegi",
+            "manuale", "istruzioni", "custodia", "disco", "cartuccia", "requisiti",
+            "espansione", "firaxis", "loki", "sierra", "microprose", "lucasarts"
+          ]
+        },
+        "raccolta": {
+          "bonus": 75,
+          "ancillaries_or": ["brani", "successi", "artisti", "musica", "singoli", "album", "cd", "volume"]
+        },
+        "antologia": {
+          "bonus": 70,
+          "ancillaries_or": ["musicale", "brani", "discografia", "copertina", "tracce", "opera"]
+        },
+        "collezione": {
+          "bonus": 65,
+          "ancillaries_or": ["musicale", "discografica", "brani", "album", "singoli", "hit"]
+        }
+      }
+    },
+    "personal_care": {
+      "threshold": 50,
+      "triggers": {
+        "docciaschiuma": 60,
+        "bagnoschiuma": 60,
+        "shampoo": 60,
+        "gel doccia": 60,
+        "gel rinfrescante": 60,
+        "gel detergente": 60,
+        "gel igienizzante": 60,
+        "talco": 35,
+        "dermatologicamente": 45,
+        "toeletta": 35,
+        "aqua": 40,
+        "parfum": 40,
+        "sulfate": 40,
+        "cura del corpo": 45,
+        "dentifricio": 65,
+        "dentifricia": 60,
+        "pasta dentifricia": 65,
+        "igiene orale": 50,
+        "spugna": 55,
+        "massaggio": 35,
+        "igiene corpo": 45,
+        "corpo": 15,
+        "cerotto": 45,
+        "cerotti": 45,
+        "spazzolino": 50,
+        "pettine": 45,
+        "spazzola": 45,
+        "spazzole": 45,
+        "capelli": 35,
+        "no-dol": 55,
+        "fluido termico": 50,
+        "cosmetico": 40,
+        "silicone": 65,
+        "uso esterno": 60,
+        "ipoallergenico": 40,
+        "contatto": 20,
+        "occhi": 20,
+        "manico": 30,
+        "dentatura": 40,
+        "fl. oz": 40,
+        "capelli grassi": 50,
+        "pelle grassa": 50,
+        "sebo normalizzante": 50,
+        "sebonormalizzante": 50,
+        "dispositivo medico": 85,
+        "fasciatura": 75,
+        "benda": 75,
+        "garza": 70,
+        "cerotto": 60,
+        "cerotti": 60
+      },
+      "conditional_triggers": {
+        "denti": {
+          "bonus": 65,
+          "ancillaries_or": ["spazzolino", "dentifricio", "placca", "alito", "gengive", "sbiancante"]
+        },
+        "crema": {
+          "bonus": 65,
+          "ancillaries_or": ["mani", "idratante", "solare", "viso", "corpo", "pelle", "anti-rughe", "antirughe"]
+        },
+        "compresse": {
+          "bonus": 65,
+          "ancillaries_or": ["garza", "garze", "sterili", "dentiera", "pulizia", "medicazione", "monouso"]
+        },
+        "rasoio": {
+          "bonus": 75,
+          "ancillaries_or": ["lame", "lamette", "testina", "ricambio", "rasatura", "striscia"]
+        },
+        "sapone": {
+          "bonus": 70,
+          "ancillaries_or": ["mani", "corpo", "viso", "intimo", "liquido", "solido", "idratante", "toilette", "toeletta"]
+        },
+        "risciacquare": {
+          "bonus": 40,
+          "ancillaries_or": [
+            "capelli",
+            "shampoo",
+            "balsamo",
+            "denti",
+            "orale",
+            "viso",
+            "schiuma",
+            "occhi"
+          ]
+        },
+        "bagno": {
+          "bonus": 50,
+          "ancillaries_or": ["doccia", "schiuma", "sali", "crema", "detergente", "corpo"]
+        },
+        "adesivo": {
+          "bonus": 60,
+          "ancillaries_or": ["protesi", "dentiera", "cerotto", "medico"]
+        },
+        "detergente": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "intimo",
+            "viso",
+            "corpo",
+            "delicato",
+            "pelle",
+            "pelli",
+            "mani",
+            "struccante",
+            "idratante",
+            "dermatologico",
+            "dermatologicamente",
+            "sebo"
+          ]
+        },
+        "olio": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "doccia",
+            "corpo",
+            "capelli",
+            "argan",
+            "jojoba",
+            "mandorle",
+            "cocco",
+            "ricino",
+            "essenziale",
+            "idratante",
+            "struccante",
+            "detergente",
+            "massaggio",
+            "solare",
+            "protettivo"
+          ]
+        },
+        "latte": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "detergente",
+            "corpo",
+            "solare",
+            "doposole",
+            "idratante",
+            "struccante",
+            "viso",
+            "nutriente",
+            "tonificante",
+            "lenitivo",
+            "pelle",
+            "pelli",
+            "trattamento",
+            "dermatologicamente"
+          ]
+        },
+        "grassa": {
+          "bonus": 50,
+          "ancillaries_or": [
+            "pelle",
+            "cute",
+            "sebo",
+            "purificante",
+            "detergente",
+            "viso"
+          ]
+        },
+        "grassi": {
+          "bonus": 50,
+          "ancillaries_or": [
+            "capelli",
+            "cute",
+            "cuoio capelluto",
+            "sebo",
+            "lavaggi frequenti",
+            "shampoo"
+          ]
+        },
+        "near": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "doccia",
+            "shampoo",
+            "sapone",
+            "crema",
+            "detergente",
+            "deodorante",
+            "dermatologicamente",
+            "bagnoschiuma",
+            "cosmetics",
+            "bagno",
+            "mani",
+            "viso",
+            "corpo",
+            "idratante",
+            "intimo",
+            "pelle"
+          ]
+        },
+        "fasciatura": {
+          "bonus": 75,
+          "ancillaries_or": ["elastica", "articolazioni", "muscoli", "pelle non lesa", "sostegno", "medica", "compressione", "formicolio", "intorpidimento"]
+        },
+        "benda": {
+          "bonus": 75,
+          "ancillaries_or": ["elastica", "orlata", "garza", "medica", "fissaggio", "articolazioni", "compressione"]
+        },
+        "garza": {
+          "bonus": 70,
+          "ancillaries_or": ["sterile", "idrofila", "compresse", "medica", "monouso", "pelle"]
+        },
+        "traspirante": {
+          "bonus": 50,
+          "ancillaries_or": ["viso", "corpo", "dermatologicamente", "pelle"]
+        }
+      }
+    },
+    "others": {
+      "threshold": 60,
+      "triggers": {
+        "aic": 95,
+        "ricetta medica": 95,
+        "foglio illustrativo": 95,
+        "foglietto illustrativo": 95,
+        "dispensata dal ssn": 90,
+        "servizio sanitario": 85,
+        "medicinale": 90,
+        "farmaco": 90,
+        "paracetamolo": 85,
+        "tachipirina": 85,
+        "aspirina": 85,
+        "ibuprofene": 85,
+        "uso orale": 80,
+        "posologia": 70,
+        "uso esterno": 65,
+        "detraibile": 70,
+        "soluzione iniettabile": 80,
+        "penna preriempita": 80,
+        "uso sottocutaneo": 80,
+        "muriatico": 90,
+        "cloridrico": 90
+      },
+      "conditional_triggers": {
+        "compresse": {
+          "bonus": 75,
+          "ancillaries_or": ["mg", "uso orale", "principio attivo", "posologia", "ricetta", "foglietto", "illustrativo", "medica", "bambini", "scadenza", "lotto", "ssn"]
+        },
+        "capsule": {
+          "bonus": 75,
+          "ancillaries_or": ["mg", "uso orale", "principio attivo", "posologia", "ricetta", "foglietto", "illustrativo", "medica", "bambini", "scadenza", "lotto", "ssn"]
+        },
+        "unguento": {
+          "bonus": 75,
+          "ancillaries_or": [
+            "%",
+            "mg",
+            "ml",
+            "g",
+            "uso esterno",
+            "appl",
+            "cute"
+          ]
+        },
+        "%": {
+          "bonus": 40,
+          "ancillaries_or": [
+            "soluzione",
+            "gocce",
+            "posologia",
+            "principio attivo",
+            "sospensione",
+            "somministrazione",
+            "bustine"
+          ]
+        },
+        "farmaceutico": {
+          "bonus": 80,
+          "ancillaries_or": [
+            "soluzione iniettabile",
+            "penna preriempita",
+            "uso sottocutaneo",
+            "foglietto illustrativo",
+            "medicinale"
+          ]
+        },
+        "soluzione": {
+          "bonus": 80,
+          "ancillaries_or": [
+            "principio attivo",
+            "posologia",
+            "ricetta medica",
+            "fustella",
+            "aic",
+            "iniettabile",
+            "orale",
+            "oftalmica",
+            "per infusione",
+            "cutanea"
+          ]
+        }
+      }
+    },
+    "astronomy": {
+      "threshold": 65,
+      "triggers": {
+        "f/": 50,
+        "focale": 45,
+        "rifrattore": 60,
+        "riflettore": 60,
+        "equatoriale": 30,
+        "ingrandimenti": 25,
+        "arcmin": 50
+      },
+      "conditional_triggers": {}
+    },
+    "home_objects": {
+      "threshold": 50,
+      "bias": 0,
+      "triggers": {
+        "spegnifuoco": 95,
+        "estintore": 95,
+        "antincendio": 90,
+        "appendiabiti": 40,
+        "luminaria": 50,
+        "luminarie": 50,
+        "catena luminosa": 50,
+        "2004/648": 90,
+        "tensioattivi": 85,
+        "anionici": 80,
+        "gabbietta": 75,
+        "detergenti": 20,
+        "antiveleni": 50,
+        "potatura": 85,
+        "giardinaggio": 70,
+        "germinabilità": 50,
+        "varietà vigorosa": 30,
+        "foglie bollose": 30,
+        "sementi ortive": 60,
+        "semina in campo": 60,
+        "semina in serra": 60,
+        "vernice": 85,
+        "bomboletta": 70,
+        "alchidica": 95,
+        "sopraverniciabile": 90,
+        "nitrocellulosa": 95,
+        "contenitore pressurizzato": 60,
+        "fiamme libere": 55,
+        "concime": 100,
+        "fertilizzante": 100,
+        "fabbricante": 50,
+        "tenore dichiarato": 60,
+        "fuori dalla portata": 80,
+        "chelato": 100,
+        "cancelleria": 100,
+        "matite": 80,
+        "pastelli": 80,
+        "disgorgante": 95,
+        "sturalavandino": 95,
+        "tubature": 80,
+        "ingorgo": 80,
+        "ingorghi": 80,
+        "sbiancanti a base di cloro": 85,
+        "colla": 85,
+        "adesivo di montaggio": 90,
+        "incollare": 75,
+        "tasselli": 70,
+        "piastrelle": 65,
+        "verniciabile": 60,
+        "guanti monouso": 50,
+        "guanti in lattice": 50,
+        "guanti in nitrile": 60,
+        "detergente per superfici dure": 65,
+        "reg.648/2004": 80,
+        "reg. 648/2004": 80,
+        "reg.648/ 2004": 80,
+        "pulisce e fa brillare": 50,
+        "vetri e cristalli": 50,
+        "mobili laccati": 40,
+        "smacchia": 35,
+        "disincrostante": 50,
+        "sgrassatore": 50,
+        "sbiancante": 50,
+        "incrostazioni": 50,
+        "olio motore": 75,
+        "tovaglia": 75,
+        "runner": 55,
+        "coprimacchia": 70,
+        "strofinaccio": 70,
+        "canovaccio": 70,
+        "copriletto": 70,
+        "piumone": 70,
+        "lenzuolo": 70,
+        "federa": 65,
+        "tenda": 60,
+        "doccetta": 30,
+        "miscelatore": 25,
+        "rubinetto": 20,
+        "colonna doccia": 25,
+        "polistirolo": 80,
+        "lega di zinco": 90,
+        "caucciù": 80,
+        "clip di chiusura": 80,
+        "nastro elastico": 80,
+        "fascetta elastica": 80,
+        "gancio a carabina": 90,
+        "moschettone": 90
+      },
+      "conditional_triggers": {
+        "scarico": {
+          "bonus": 85,
+          "ancillaries_or": ["tubi", "tubature", "acqua", "wc", "lavandino", "gel", "ostinato", "intasato"]
+        },
+        "scarichi": {
+          "bonus": 85,
+          "ancillaries_or": ["tubi", "tubature", "acqua", "wc", "lavandino", "gel", "ostinato", "intasato"]
+        },
+        "incendio": {
+          "bonus": 70,
+          "ancillaries_or": ["schiuma", "garage", "auto", "supporto", "estintore", "polvere"]
+        },
+        "fuochi": {
+          "bonus": 70,
+          "ancillaries_or": ["schiuma", "garage", "auto", "supporto", "estintore", "polvere"]
+        },
+        "forbici": {
+          "bonus": 95,
+          "ancillaries_or": ["potatura", "lama", "taglio", "ramo", "acciaio", "siepi"]
+        },
+        "vite": {
+          "bonus": 65,
+          "ancillaries_or": ["acciaio", "zincato", "filettatura", "tassello", "bullone", "esagonale", "spaccata"]
+        },
+        "viti": {
+          "bonus": 65,
+          "ancillaries_or": ["acciaio", "zincato", "filettatura", "tassello", "bullone", "esagonale", "spaccata"]
+        },
+        "bicchiere": {
+          "bonus": 70,
+          "ancillaries_or": ["vetro", "cristallo", "calice", "lavastoviglie", "trasparente"]
+        },
+        "tazza": {
+          "bonus": 70,
+          "ancillaries_or": ["porcellana", "ceramica", "mug", "colazione", "lavastoviglie"]
+        },
+        "piatto": {
+          "bonus": 60,
+          "ancillaries_or": ["porcellana", "ceramica", "fondi", "piani", "servizio"]
+        },
+        "scopa": {
+          "bonus": 75,
+          "ancillaries_or": ["manico", "setole", "pavimenti", "lavapavimenti", "saggina"]
+        },
+        "pinza": {
+          "bonus": 85,
+          "ancillaries_or": ["acciaio", "regolabile", "professionale", "idraulica", "cromo", "metallo"]
+        },
+        "pinze": {
+          "bonus": 85,
+          "ancillaries_or": ["acciaio", "regolabile", "professionale", "idraulica", "cromo", "metallo"]
+        },
+        "ammorbidente": {
+          "bonus": 85,
+          "ancillaries_or": ["lavatrice", "bucato", "capi", "risciacquo", "lavaggi", "profumazione", "concentrato"]
+        },
+        "detersivo": {
+          "bonus": 80,
+          "ancillaries_or": ["lavatrice", "bucato", "smacchiatore", "igienizzante", "lavaggio", "dosi"]
+        },
+        "lavatrice": {
+          "bonus": 65,
+          "ancillaries_or": ["vaschetta", "bucato", "risciacquo", "detersivo", "ammorbidente", "lavaggi"]
+        },
+        "detergente": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "superfici",
+            "dure",
+            "vetri",
+            "cristalli",
+            "pavimenti",
+            "bagno",
+            "cucina",
+            "multiuso",
+            "sanitari",
+            "flacone",
+            "spruzzo"
+          ]
+        },
+        "olio": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "motore",
+            "sintetico",
+            "freni",
+            "idraulico",
+            "cambio",
+            "2t",
+            "4t",
+            "lubrificante",
+            "catena",
+            "5w30",
+            "10w40",
+            "15w40",
+            "0w20"
+          ]
+        },
+        "antimacchia": {
+          "bonus": 75,
+          "ancillaries_or": ["tovaglia", "runner", "coprimacchia", "tessuto", "tavola", "cucina"]
+        },
+        "tessuto": {
+          "bonus": 60,
+          "ancillaries_or": ["tovaglia", "runner", "tenda", "lenzuolo", "federa", "cucina", "arredo", "tavola"]
+        },
+        "cuscino": {
+          "bonus": 55,
+          "ancillaries_or": ["poliestere", "cotone", "fodera", "imbottitura", "tessuto", "divano", "letto"]
+        },
+        "microfibra": {
+          "bonus": 50,
+          "ancillaries_or": ["matrimoniale", "singolo", "piazza", "letto", "misura", "cm", "gsm", "cuscino", "piumino"]
+        },
+        "traspirante": {
+          "bonus": 50,
+          "ancillaries_or": ["letto", "matrimoniale", "piumino", "gsm"]
+        },
+        "etilene": {
+          "bonus": 80,
+          "ancillaries_or": ["gomma", "propilene", "epdm"]
+        }
+      }
+    },
+    "electronics": {
+      "threshold": 50,
+      "triggers": {
+        "monitor": 70,
+        "computer": 65,
+        "router": 65,
+        "modem": 65,
+        "d-link": 70,
+        "tp-link": 70,
+        "linksys": 70,
+        "netgear": 70,
+        "access point": 60,
+        "logitech": 75,
+        "datatraveler": 65,
+        "pegi": 100,
+        "hdmi": 60,
+        "torcia": 60,
+        "batteria": 50,
+        "batterie": 50,
+        "linux": 75,
+        "debian": 65,
+        "slackware": 65,
+        "suse": 65,
+        "freebsd": 75,
+        "openbsd": 75,
+        "netbsd": 75,
+        "microsoft": 75,
+        "msdn": 80,
+        "msdos": 90,
+        "ms-dos": 90,
+        "CE 0682": 90,
+        "brondi": 90,
+        "gigaset": 90,
+        "motorola": 90,
+        "nokia": 90,
+        "ericsson": 90,
+        "siemens": 90,
+        "vodafone": 85,
+        "fastweb": 85,
+        "iliad": 85,
+        "windtre": 90,
+        "postemobile": 85,
+        "telecom italia": 90,
+        "infostrada": 85,
+        "tiscali": 85,
+        "wifi": 75,
+        "wi-fi": 75,
+        "mbps": 80,
+        "gbps": 85,
+        "fibra ottica": 40
+      },
+      "conditional_triggers": {
+        "cellulare": {
+          "bonus": 80,
+          "ancillaries_or": ["GSM", "dual band", "base di ricarica", "base di appoggio"]
+        },
+        "tim": {
+          "bonus": 85,
+          "ancillaries_or": ["sim", "ricarica", "telecom", "fibra", "gigabyte", "giga", "4g", "5g", "operatore", "offerta", "abbonamento", "linea", "modem", "voce", "e-sim", "esim"]
+        },
+        "wind": {
+          "bonus": 80,
+          "ancillaries_or": ["tre", "windtre", "sim", "ricarica", "infostrada", "giga", "4g", "5g", "operatore", "fibra"]
+        },
+        "very": {
+          "bonus": 85,
+          "ancillaries_or": ["mobile", "sim", "ricarica", "giga", "operatore", "4g", "5g", "offerta"]
+        },
+        "kena": {
+          "bonus": 85,
+          "ancillaries_or": ["mobile", "sim", "ricarica", "giga", "operatore", "4g", "5g", "offerta"]
+        },
+        "cavo": {
+          "bonus": 60,
+          "ancillaries_or": ["usb", "type-c", "adattatore", "connettore"]
+        },
+        "lampadina": {
+          "bonus": 60,
+          "ancillaries_or": ["watt", "lumen", "e14", "e27", "220v", "230v", "12v"]
+        },
+        "led": {
+          "bonus": 60,
+          "ancillaries_or": ["batterie", "watt", "lumen", "1,5v", "1.5v", "3v", "9v", "12v", "torcia", "lampada"]
+        },
+        "console": {
+          "bonus": 90,
+          "ancillaries_or": ["playstation", "ps5", "ps4", "xbox", "nintendo", "switch", "atari", "cavo", "adattatore", "seriale", "modello", "istruzioni", "alimentatore"]
+        },
+        "controller": {
+          "bonus": 85,
+          "ancillaries_or": ["playstation", "xbox", "nintendo", "dualsense", "gamepad", "cavo", "adattatore", "filo", "comandi"]
+        },
+        "power rating": {
+          "bonus": 85,
+          "ancillaries_or": ["220-240v", "110v", "50/60hz", "50hz", "60hz", "1.7a", "v~"]
+        },
+        "fcc": {
+          "bonus": 80,
+          "ancillaries_or": ["for home or office use", "class b", "standards", "compliance", "tested", "part 15"]
+        },
+        "energy star": {
+          "bonus": 85,
+          "ancillaries_or": ["partner", "guidelines", "efficiency", "meets"]
+        },
+        "serial no": {
+          "bonus": 70,
+          "ancillaries_or": ["model no", "manufactured", "220-240v", "50/60hz", "france", "china", "taiwan", "canada"]
+        },
+        "dect": {
+          "bonus": 85,
+          "ancillaries_or": ["gap", "eco", "telefono", "portatile", "base", "risparmio"]
+        },
+        "eco dect": {
+          "bonus": 85,
+          "ancillaries_or": []
+        },
+        "energy save": {
+          "bonus": 60,
+          "ancillaries_or": ["dect", "cordless", "battery", "risparmio"]
+        },
+        "alimentazione": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "v",
+            "ma",
+            "mah",
+            "w",
+            "hz",
+            "input",
+            "output",
+            "ca",
+            "cc",
+            "vac",
+            "vdc",
+            "adattatore",
+            "tensione",
+            "amperaggio"
+          ]
+        },
+        "adattatore": {
+          "bonus": 50,
+          "ancillaries_or": ["ca", "cc", "corrente", "caricatore", "spina"]
+        }
+
+      }
+    },
+    "apparel": {
+      "threshold": 55,
+      "triggers": {
+        "100% cotone": 75,
+        "non candeggiare": 65,
+        "lavare a secco": 70,
+        "non lavare a secco": 70,
+        "non asciugare in asciugatrice": 65,
+        "stirare a bassa temperatura": 60
+      },
+      "conditional_triggers": {
+        "made in italy": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "taglia", "vestibilità", "capo", "indossare", "donna", "uomo", "bambino", "maglia", "pantalone"
+          ]
+        },
+        "composizione": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "taglia", "vestibilità", "capo", "indossare", "donna", "uomo", "bambino", "stiro", "lavaggio a mano"
+          ]
+        },
+        "lavaggio a mano": {
+          "bonus": 65,
+          "ancillaries_or": ["taglia", "capo", "indossare", "donna", "uomo", "bambino"]
+        },
+        "taglia": {
+          "bonus": 70,
+          "ancillaries_or": ["\\b(s|m|l)\\b", "xl", "xxl", "xs", "eur", "it", "cm"]
+        },
+        "cotone": {
+          "bonus": 60,
+          "ancillaries_or": ["taglia", "vestibilità", "capo", "indossare", "donna", "uomo", "bambino", "stiro"]
+        },
+        "poliestere": {
+          "bonus": 60,
+          "ancillaries_or": ["taglia", "vestibilità", "capo", "indossare", "donna", "uomo", "bambino", "stiro"]
+        }
+      }
+    }
+  }
+}

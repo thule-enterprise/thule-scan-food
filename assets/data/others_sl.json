@@ -1,0 +1,96 @@
+{
+  "language": "sl",
+  "domain_logic": {
+    "books": {
+      "threshold": 60,
+      "triggers": {
+        "knjiga": 60,
+        "roman": 60,
+        "poglavje": 50,
+        "založba": 50,
+        "izdaja": 40,
+        "avtor": 35,
+        "isbn": 80
+      },
+      "conditional_triggers": {}
+    },
+    "media": {
+      "threshold": 60,
+      "triggers": {
+        "glasba": 50,
+        "režiser": 50,
+        "igralci": 40,
+        "trajanje": 40,
+        "skladatelj": 50,
+        "pesmi": 40
+      },
+      "conditional_triggers": {}
+    },
+    "electronics": {
+      "threshold": 50,
+      "triggers": {
+        "baterija": 60,
+        "polnilnik": 70,
+        "kabel": 50,
+        "napajanje": 60,
+        "zaslon": 40,
+        "brezžično": 50,
+        "navodila za uporabo": 50
+      },
+      "conditional_triggers": {}
+    },
+    "apparel": {
+      "threshold": 55,
+      "triggers": {
+        "bombaž": 75,
+        "poliester": 60,
+        "velikost": 60,
+        "ročno pranje": 65,
+        "ne beliti": 65
+      },
+      "conditional_triggers": {}
+    },
+    "personal_care": {
+      "threshold": 50,
+      "triggers": {
+        "robčki": 55,
+        "vlažni": 40,
+        "negu": 35,
+        "šampon": 60,
+        "milo": 50,
+        "krema za roke": 60,
+        "gel za tuširanje": 60,
+        "zobna pasta": 65,
+        "obliž": 50,
+        "samo za zunanjo uporabo": 60
+      },
+      "conditional_triggers": {}
+    },
+    "home_objects": {
+      "threshold": 55,
+      "triggers": {
+        "očala": 45,
+        "čiščenje": 40,
+        "leče": 50,
+        "skleda": 25,
+        "čistilo": 65,
+        "gnojilo": 90,
+        "gasilni aparat": 95,
+        "škarje za obrezovanje": 90,
+        "karabin": 90,
+        "elastični trak": 85,
+        "cinkova zlitina": 90
+      },
+      "conditional_triggers": {
+        "klešče": {
+          "bonus": 85,
+          "ancillaries_or": ["jeklene", "nastavljive", "jeklo", "profesionalne"]
+        },
+        "etilen": {
+          "bonus": 80,
+          "ancillaries_or": ["kavčuk", "kavcuk", "guma", "propilen", "epdm"]
+        }
+      }
+    }
+  }
+}

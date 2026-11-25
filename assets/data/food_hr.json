@@ -1,0 +1,59 @@
+{
+  "language": "hr",
+  "domain": "food",
+  "domain_logic": {
+    "food": {
+      "threshold": 50,
+      "bias": 35,
+      "triggers": {
+        "sastojci": 40,
+        "hranjiva vrijednost": 50,
+        "masti": 25,
+        "od kojih zasičene": 30,
+        "ugljikohidrati": 25,
+        "od kojih šećer": 25,
+        "bjelančevine": 25,
+        "sol (g)": 25,
+        "kuhinjska sol": 20,
+        "energija": 30,
+        "liker": 20,
+        "pelinkovac": 50,
+        "grah": 60,
+        "graha": 60
+      },
+      "conditional_triggers": {
+        "sastojci": {
+          "bonus": 50,
+          "ancillaries_or": ["100g", "kcal", "kj", "masti", "seceri", "bjelancevine", "sol"]
+        },
+        "kava": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "pržena",
+            "mljevena",
+            "mješavina",
+            "zrna",
+            "instant",
+            "espresso",
+            "moka"
+          ]
+        }
+      }
+    }
+  },
+  "industrial_technical_triggers": {
+    "food_indicators": [
+      "smjesa za paniranje", "prethodno prženo", "brzo smrznuto", "riblje meso", "u zamrzivaču",
+      "termicke obrade", "prethodne termičke", "vrijedi do", "zatvoreno", "br partije",
+      "hladnjaku", "kontroliranoj atmosferi", "bez glutena"
+    ]
+  },
+  "contextual_matrices": [
+    {
+      "umbrella_brand": "LUPILU",
+      "boosts": [
+        { "keywords": ["kašica", "biskvit", "dječja"], "target_domain": "food", "bonus": 45 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "domain_logic": {
+    "books": {
+      "threshold": 60,
+      "triggers": {
+        "novel": 60,
+        "chapters": 50,
+        "paperback": 50,
+        "hardcover": 50,
+        "softcover": 50,
+        "fiction": 50,
+        "non-fiction": 50,
+        "bestselling author": 50,
+        "published by": 40,
+        "first printing": 40,
+        "printed in": 40,
+        "cataloging-in-publication": 60,
+        "index": 40,
+        "bbc books": 80
+      },
+      "conditional_triggers": {}
+    },
+    "media": {
+      "threshold": 60,
+      "triggers": {
+        "directed by": 50,
+        "produced by": 40,
+        "screenplay by": 50,
+        "starring": 50,
+        "cast": 40,
+        "run time": 40,
+        "running time": 40,
+        "special features": 50,
+        "bonus features": 50,
+        "deleted scenes": 50,
+        "extended scenes": 50,
+        "audio commentary": 40,
+        "theatrical trailer": 50,
+        "widescreen": 40,
+        "aspect ratio": 40,
+        "dual-layer": 40,
+        "pal": 35,
+        "ntsc": 35,
+        "dolby digital": 45,
+        "surround": 40,
+        "subtitles": 40,
+        "colour": 35,
+        "color": 35,
+        "dvd": 30,
+        "blu-ray disc": 70,
+        "vhs": 30,
+        "compact disc": 70,
+        "digital audio": 60,
+        "complete series": 75,
+        "box set": 80,
+        "special edition": 60,
+        "collector's edition": 60,
+        "philharmonic": 60,
+        "gameplay": 85,
+        "replayable": 75,
+        "greatest hits": 50,
+        "best of": 50,
+        "platinum collection": 50,
+        "gold collection": 50,
+        "complete sessions": 50
+      },
+      "conditional_triggers": {
+
+        "concert": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "orchestra",
+            "theatre choir",
+            "theater choir",
+            "tracklist",
+            "opera",
+            "symphony",
+            "symphonies",
+            "concerto",
+            "sonata",
+            "conductor",
+            "composer",
+            "soprano",
+            "tenor",
+            "baritone",
+            "movement",
+            "box set",
+            "tracks"
+          ]
+        },
+        "anthology": {
+          "bonus": 75,
+          "ancillaries_or": [
+            "music",
+            "tracks",
+            "discography",
+            "album",
+            "singles",
+            "recordings"
+          ]
+        },
+        "collection": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "music",
+            "hits",
+            "singles",
+            "album",
+            "tracks",
+            "remastered",
+            "essential"
+          ]
+        },
+        "sessions": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "studio",
+            "live",
+            "bbc",
+            "unreleased",
+            "bonus tracks",
+            "remastered",
+            "recordings"
+          ]
+        },
+        "game": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "requirements", "system", "loki", "firaxis", "sierra", "microprose",
+            "lucasarts", "gameplay", "replayable", "3d", "cd-rom", "dvd-rom",
+            "linux", "windows", "dos", "mac", "manual", "box", "esrb", "expansion",
+            "capcom", "konami", "blizzard", "valve", "bethesda", "bioware"
+          ]
+        }
+      }
+    },
+    "electronics": {
+      "threshold": 50,
+      "triggers": {
+        "programming": 60,
+        "platforms": 50,
+        "subscriptions": 45,
+        "developer": 65,
+        "floppy": 75,
+        "cartridge": 75,
+        "toner": 80,
+        "5vdc": 90,
+        "12vdc": 90,
+        "westerndigital": 85,
+        "pegi": 100,
+        "esrb": 100,
+        "nintendo switch": 90,
+        "ps5": 90,
+        "ps4": 80,
+        "xbox": 90,
+        "multiplayer": 60,
+        "players": 40,
+        "co-op": 50,
+        "storage required": 50,
+        "dualshock": 60,
+        "autosave": 50,
+        "wd15ears": 50,
+        "installation": 30,
+        "wd align": 50,
+        "licensing": 30,
+        "solutions": 20,
+        "discs": 20,
+        "cordless phone": 90,
+        "cordless telephone": 90,
+        "call blocking": 75,
+        "call block": 70,
+        "speakerphone": 60,
+        "hands-free": 60,
+        "fiber optic": 40,
+        "fibre optic": 40,
+        "fiber-optic": 40,
+        "fibre-optic": 40,
+        "smartphone": 90,
+        "mobile phone": 90,
+        "cell phone": 85,
+        "cellular phone": 85,
+        "imei": 95,
+        "dual sim": 85,
+        "dual-sim": 85,
+        "esim": 85,
+        "e-sim": 85,
+        "touchscreen": 75,
+        "touch screen": 75,
+        "in the box": 75,
+        "package contents": 75,
+        "box contents": 75,
+        "usb-c": 75,
+        "type-c": 70,
+        "fast charging": 80,
+        "quick charge": 80,
+        "wireless charging": 80,
+        "snapdragon": 85,
+        "dimensity": 85,
+        "exynos": 85,
+        "bionic": 85,
+        "octa-core": 80,
+        "quad-core": 75,
+        "amoled": 80,
+        "ip68": 80,
+        "ip67": 75,
+        "mah": 65,
+        "raspberry Pi": 85,
+        "banana Pi": 85,
+        "orange Pi": 85,
+        "li-ion": 65,
+        "battery model": 65,
+        "power bank": 65,
+        "charge voltage": 65,
+        "do not disassemble": 65,
+        "designated charger": 65,
+        "may explode": 65
+      },
+      "conditional_triggers": {
+        "console": {
+          "bonus": 90,
+          "ancillaries_or": [
+            "playstation",
+            "ps5",
+            "ps4",
+            "xbox",
+            "nintendo",
+            "switch",
+            "atari",
+            "cable",
+            "adapter",
+            "serial",
+            "model",
+            "instructions",
+            "wireless"
+          ]
+        },
+        "controller": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "playstation",
+            "xbox",
+            "nintendo",
+            "dualsense",
+            "gamepad",
+            "cable",
+            "adapter",
+            "wireless",
+            "joystick"
+          ]
+        },
+        "handset": {
+          "bonus": 70,
+          "ancillaries_or": ["base", "dect", "battery", "display", "charger"]
+        },
+        "broadband": {
+          "bonus": 75,
+          "ancillaries_or": ["router", "modem", "gateway", "wifi", "wi-fi"]
+        },
+        "phone": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "smart",
+            "mobile",
+            "cell",
+            "cordless",
+            "display",
+            "charger",
+            "battery",
+            "sim",
+            "camera",
+            "android",
+            "ios",
+            "iphone",
+            "galaxy",
+            "xiaomi",
+            "screen",
+            "wireless",
+            "5g",
+            "4g"
+          ]
+        },
+        "telephone": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "cordless",
+            "digital",
+            "blocking",
+            "display",
+            "speaker",
+            "wireless",
+            "hands-free",
+            "dect",
+            "answering"
+          ]
+        },
+        "charging": {
+          "bonus": 80,
+          "ancillaries_or": [
+            "fast",
+            "wireless",
+            "quick",
+            "watt",
+            "adapter",
+            "usb-c",
+            "type-c",
+            "battery",
+            "cable",
+            "power"
+          ]
+        },
+        "camera": {
+          "bonus": 75,
+          "ancillaries_or": [
+            "megapixel",
+            "mp", "ultra-wide",
+            "telephoto",
+            "selfie",
+            "lens",
+            "main",
+            "triple",
+            "quad",
+            "sensor"
+          ]
+        },
+        "apple": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "iphone",
+            "ipad",
+            "macbook",
+            "designed by",
+            "cupertino",
+            "airpods",
+            "watch",
+            "ios",
+            "lightning"
+          ]
+        },
+        "cherry": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "switch",
+            "switches",
+            "mx",
+            "mw",
+            "mw",
+            "dw",
+            "dc",
+            "kc",
+            "kw",
+            "keyboard",
+            "stream",
+            "keycaps",
+            "layout",
+            "anti-ghosting",
+            "polling rate"
+          ]
+        },
+        "blackberry": {
+          "bonus": 85,
+          "ancillaries_or": [
+            "bold",
+            "curve",
+            "classic",
+            "passport",
+            "torch",
+            "pearl",
+            "storm",
+            "priv",
+            "keyone",
+            "key2",
+            "z10",
+            "q10",
+            "z30",
+            "leap",
+            "rim",
+            "qwerty",
+            "phone",
+            "smartphone",
+            "mobile",
+            "device",
+            "network"
+          ]
+        },
+        "radio": {
+          "bonus": 75,
+          "ancillaries_or": [
+            "am/fm",
+            "am - fm",
+            "am-fm",
+            "am / fm",
+            "khz",
+            "mhz",
+            "tuning",
+            "speaker",
+            "stereo",
+            "mono",
+            "band",
+            "fm",
+            "am"
+          ]
+        },
+        "tuning": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "khz",
+            "mhz",
+            "fm",
+            "am",
+            "band",
+            "volume",
+            "stereo",
+            "mono",
+            "speaker"
+          ]
+        },
+        "speaker": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "mono",
+            "stereo",
+            "audio",
+            "volume",
+            "tuning",
+            "am/fm",
+            "am - fm",
+            "am-fm",
+            "am / fm",
+            "khz",
+            "ohm",
+            "watt",
+            "watts",
+            "impedance",
+            "system",
+            "multimedia",
+            "subwoofer",
+            "power",
+            "supply",
+            "ac230v",
+            "50hz",
+            "60hz",
+            "va"
+          ]
+        },
+        "hazard": {
+          "bonus": 50,
+          "ancillaries_or": [
+            "shock",
+            "electric",
+            "voltage",
+            "high",
+            "caution",
+            "danger",
+            "fire",
+            "risk",
+            "opening",
+            "service"
+          ]
+        },
+        "sata": {
+          "bonus": 45,
+          "ancillaries_or": [
+            "hdd",
+            "ssd",
+            "drive",
+            "cache",
+            "westerndigital",
+            "seagate",
+            "toshiba",
+            "nvme",
+            "pcie",
+            "controller",
+            "5vdc",
+            "12vdc"
+          ]
+        },
+        "drive": {
+          "bonus": 35,
+          "ancillaries_or": [
+            "hdd",
+            "ssd",
+            "sata",
+            "cache",
+            "westerndigital",
+            "seagate",
+            "toshiba",
+            "nvme",
+            "pcie",
+            "format",
+            "5vdc",
+            "12vdc"
+          ]
+        },
+        "cache": {
+          "bonus": 35,
+          "ancillaries_or": [
+            "hdd",
+            "ssd",
+            "sata",
+            "drive",
+            "westerndigital",
+            "seagate",
+            "toshiba",
+            "mb",
+            "gb",
+            "5vdc",
+            "12vdc"
+          ]
+        },
+        "jumpers": {
+          "bonus": 40,
+          "ancillaries_or": [
+            "hdd",
+            "ssd",
+            "sata",
+            "drive",
+            "westerndigital",
+            "seagate",
+            "toshiba",
+            "setting",
+            "master",
+            "slave",
+            "5vdc",
+            "12vdc"
+          ]
+        },
+        "partition": {
+          "bonus": 35,
+          "ancillaries_or": [
+            "hdd",
+            "ssd",
+            "drive",
+            "westerndigital",
+            "seagate",
+            "formatting",
+            "cloning",
+            "windows",
+            "5vdc",
+            "12vdc"
+          ]
+        },
+        "installation": {
+          "bonus": 35,
+          "ancillaries_or": [
+            "hdd",
+            "ssd",
+            "drive",
+            "westerndigital",
+            "seagate",
+            "software",
+            "hardware",
+            "setup",
+            "5vdc",
+            "12vdc"
+          ]
+        }
+      }
+    },
+    "apparel": {
+      "threshold": 55,
+      "triggers": {
+        "100% cotton": 75,
+        "hand wash": 65,
+        "do not bleach": 70,
+        "dry clean only": 70,
+        "do not dry clean": 70,
+        "tumble dry": 60,
+        "iron low heat": 60,
+        "fabric content": 40,
+        "care instruction": 50
+      },
+      "conditional_triggers": {
+        "size": {
+          "bonus": 70,
+          "ancillaries_or": ["\\b(s|m|l)\\b", "xl", "xxl", "xs", "eur", "usa", "uk", "cm", "inches"]
+        },
+        "cotton": {
+          "bonus": 60,
+          "ancillaries_or": ["polyester", "viscose", "elastane", "wool", "silk", "wash"]
+        },
+        "polyester": {
+          "bonus": 60,
+          "ancillaries_or": ["cotton", "viscose", "elastane", "wool", "silk", "wash"]
+        }
+      }
+    },
+    "home_objects": {
+      "threshold": 50,
+      "triggers": {
+        "secateurs": 95,
+        "pruning": 90,
+        "lacquer": 85,
+        "alkyd": 95,
+        "canister": 70,
+        "explosive mixture": 60,
+        "pressurized container": 60,
+        "naked flame": 55,
+        "fire extinguisher": 95,
+        "fire suppression": 90,
+        "fertilizer": 95,
+        "blade": 30,
+        "carbon steel": 40,
+        "sharpness": 30,
+        "locking": 30,
+        "handles": 30,
+        "transport": 30,
+        "paint": 30,
+        "thinner": 40,
+        "sunlight": 30,
+        "ignition": 30,
+        "flame": 30,
+        "houseware": 60,
+        "housewares": 60,
+        "fine china": 50,
+        "earthenware": 50,
+        "dishwasher safe": 60,
+        "washer safe": 50,
+        "microwave safe": 60,
+        "food contact": 55,
+        "safe for food contact": 65,
+        "0w-20": 75,
+        "5w-30": 75,
+        "5w-40": 75,
+        "10w-40": 75,
+        "0w-30": 75,
+        "5w-30": 75,
+        "5w30": 75,
+        "5w-30 ll": 80,
+        "car oil": 75,
+        "full synthetic": 65,
+        "advanced full synthetic": 70,
+        "tablecloth": 75,
+        "table runner": 60,
+        "towel": 65,
+        "bedsheet": 70,
+        "pillowcase": 65,
+        "handshower": 65,
+        "polystyrene": 80,
+        "zinc alloy": 90,
+        "rubber": 80,
+        "sealing clip": 85,
+        "elastic band": 85,
+        "rubber band": 85,
+        "snap hook": 95,
+        "carabiner": 80
+      },
+      "conditional_triggers": {
+        "fire": {
+          "bonus": 70,
+          "ancillaries_or": ["foam", "extinguisher", "garage", "safety", "car", "mount"]
+        },
+        "pliers": {
+          "bonus": 85,
+          "ancillaries_or": ["steel", "adjustable", "chrome", "vanadium", "professional"]
+        },
+        "synthetic": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "oil",
+            "engine",
+            "motor",
+            "gasoline",
+            "diesel",
+            "hybrid",
+            "acea",
+            "api"
+          ]
+        },
+        "acea": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "c5",
+            "c6",
+            "c3",
+            "a3/b4",
+            "api",
+            "ilsac",
+            "mb-approval",
+            "longlife"
+          ]
+        },
+        "petrol": {
+          "bonus": 55,
+          "ancillaries_or": [
+            "gasoline",
+            "diesel",
+            "hybrid",
+            "engine",
+            "motor",
+            "castrol",
+            "5w-30"
+          ]
+        },
+        "gasoline": {
+          "bonus": 55,
+          "ancillaries_or": [
+            "diesel",
+            "hybrid",
+            "engine",
+            "motor",
+            "oil"
+          ]
+        },
+        "hybrid": {
+          "bonus": 50,
+          "ancillaries_or": [
+            "gasoline",
+            "petrol",
+            "diesel",
+            "engine",
+            "motor",
+            "5w-30",
+            "hyspec"
+          ]
+        },
+        "stain-resistant": {
+          "bonus": 75,
+          "ancillaries_or": ["tablecloth", "runner", "fabric", "table", "kitchen"]
+        },
+        "fabric": {
+          "bonus": 60,
+          "ancillaries_or": ["tablecloth", "curtain", "sheet", "pillowcase", "home"]
+        },
+        "hazard": {
+          "bonus": 40,
+          "ancillaries_or": [
+            "choking",
+            "chemical",
+            "cleaning",
+            "sharp",
+            "flammable",
+            "poison",
+            "spill",
+            "burn"
+          ]
+        },
+        "ethylene": {
+          "bonus": 80,
+          "ancillaries_or": ["rubber", "propylene", "epdm"]
+        }
+      }
+    },
+    "personal_care": {
+      "threshold": 50,
+      "triggers": {
+        "menthol": 30,
+        "powder": 30,
+        "bathing": 35,
+        "leg gel": 60,
+        "shower gel": 60,
+        "eye gel": 60,
+        "body wash": 60,
+        "hand cream": 60,
+        "cleansing gel": 60,
+        "inhalation": 40,
+        "velvety": 30,
+        "external use": 40,
+        "medical device": 85,
+        "bandage": 75,
+        "gauze": 70,
+        "plaster": 60
+      },
+      "conditional_triggers": {
+        "shaving": {
+          "bonus": 75,
+          "ancillaries_or": ["blade", "blades", "system", "razor", "men", "strip", "lubricating", "handle"]
+        },
+        "inci": {
+          "bonus": 60,
+          "ancillaries_or": ["aqua", "parfum", "glycerin", "palmitic acid", "stearate", "limonene", "linalool"]
+        },
+        "milk": {
+          "bonus": 65,
+          "ancillaries_or": ["shampoo", "body", "cleanser", "hydrating", "nourishing", "skin", "shower", "surfactants"]
+        },
+        "coconut": {
+          "bonus": 60,
+          "ancillaries_or": ["shampoo", "hair", "conditioner", "body", "moisturizes", "lotion"]
+        },
+        "bandage": {
+          "bonus": 75,
+          "ancillaries_or": ["elastic", "joints", "muscles", "medical", "compression", "support"]
+        }
+      }
+    }
+  }
+}

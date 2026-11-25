@@ -1,0 +1,18 @@
+{
+  "language": "de",
+  "domain": "food",
+  "domain_logic": {
+    "food": {
+      "threshold": 50,
+      "bias": 25,
+      "triggers": {
+        "nahrungsergänzungsmittel": 60,
+        "zutaten": 60,
+        "inhaltsstoffe": 60,
+        "verzehrempfehlung": 60,
+        "tagesbedarf": 60
+      },
+      "conditional_triggers": {}
+    }
+  }
+}

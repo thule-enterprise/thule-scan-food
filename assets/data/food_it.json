@@ -1,0 +1,601 @@
+{
+  "language": "it",
+  "domain": "food",
+  "domain_logic": {
+    "food": {
+      "threshold": 50,
+      "bias": 25,
+      "triggers": {
+        "valori nutrizionali": 50,
+        "di cui saturi": 30,
+        "carboidrati": 25,
+        "zuccheri": 25,
+        "proteine": 25,
+        "fibre": 25,
+        "sale": 20,
+        "kcal": 40,
+        "energia": 30,
+        "farina": 35,
+        "zucchero": 30,
+        "aceto": 35,
+        "riso": 30,
+        "risotto": 30,
+        "pasta": 30,
+        "zuppe": 30,
+        "yogurt": 30,
+        "friggi": 35,
+        "frittura": 40,
+        "cuocere": 30,
+        "bollire": 30,
+        "condire": 30,
+        "consumarsi": 25,
+        "acqua minerale": 45,
+        "residuo fisso": 65,
+        "microbiologicamente pura": 60,
+        "effervescente naturale": 50,
+        "oligominerale": 50,
+        "mg/l": 30,
+        "elementi caratterizzanti": 45,
+        "sostanze disciolte": 50,
+        "conducibilità elettrica": 45,
+        "extravergine": 45,
+        "raffinato": 30,
+        "biologico": 35,
+        "essiccato": 25,
+        "fondant": 35,
+        "fondente": 40,
+        "cioccolato": 40,
+        "gianduia": 40,
+        "gianduja": 50,
+        "pralina": 35,
+        "nocciola": 30,
+        "banana": 30,
+        "majani": 50,
+        "cremino": 50,
+        "torroncino": 40,
+        "torrone": 40,
+        "giraudi": 45,
+        "croccante": 35,
+        "venchi": 50,
+        "gianduiotto": 55,
+        "piemonte igp": 40,
+        "torroneria": 50,
+        "tartufo": 45,
+        "extranero": 35,
+        "nocciolino": 45,
+        "integratore alimentare": 85,
+        "conservare in frigo": 35,
+        "materia grassa": 25,
+        "sgocciolato": 40,
+        "fermenti lattici": 30,
+        "sale marino": 60,
+        "sale iodato": 60,
+        "miss freschezza": 60,
+        "missfreschezza": 60,
+        "aroma": 50,
+        "vanillina": 50,
+        "lievito": 50,
+        "impasto": 50,
+        "pasticceria": 50,
+        "spolverizzare": 50,
+        "preparazione per il consumo sicuro": 50,
+        "fagioli secchi": 50,
+        "fagioli borlotti": 50,
+        "minuti di cottura": 50,
+        "tempo di ammollo": 50,
+        "vino bianco": 60,
+        "vino rosso": 60,
+        "vino rosato": 60,
+        "vino frizzante": 60,
+        "vino spumante": 60,
+        "imbottigliato da": 40,
+        "imbottigliato all'origine": 40,
+        "vigneti": 50,
+        "vendemmia": 50,
+        "funghi": 40,
+        "trifolati": 50,
+        "riso originario": 70,
+        "riso roma": 70,
+        "ideale per minestre": 55,
+        "carnaroli": 50,
+        "vialone nano": 50,
+        "arborio": 50,
+        "vialone nano": 50,
+        "basmati": 50,
+        "ribe": 45,
+        "acidi grassi": 40,
+        "kj": 35,
+        "omega-3": 35,
+        "omega 3": 35
+      },
+      "conditional_triggers": {
+        "grassi": {
+          "bonus": 45,
+          "ancillaries_or": [
+            "saturi",
+            "totali",
+            "di cui",
+            "valori nutrizionali",
+            "tabella nutrizionale",
+            "100g",
+            "100 g",
+            "acidi",
+            "omega-3",
+            "omega 3",
+            "omega",
+            "monoinsaturi",
+            "polinsaturi"
+          ]
+        },
+        "pentola a pressione": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "minuti",
+            "fischio",
+            "cottura",
+            "dosi"
+          ]
+        },
+        "integratore": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "ferro",
+            "minerale",
+            "minerali",
+            "vitamine",
+            "gocce",
+            "assunzione",
+            "pasti",
+            "magnesio",
+            "potassio"
+          ]
+        },
+        "integratori": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "ferro",
+            "minerale",
+            "minerali",
+            "vitamine",
+            "gocce",
+            "assunzione",
+            "pasti",
+            "magnesio",
+            "potassio"
+          ]
+        },
+        "nutrizionali": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "valori",
+            "dichiarazione",
+            "informazioni",
+            "fabbisogno",
+            "apporto",
+            "100g"
+          ]
+        },
+        "nutrizionale": {
+          "bonus": 50,
+          "ancillaries_or": [
+            "valore",
+            "apporto",
+            "fabbisogno",
+            "profilo",
+            "dichiarazione"
+          ]
+        },
+
+        "bovino": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "macinato", "bistecca", "hamburger", "tagliata", "fesa", "noce", "filetto", "nato"]
+        },
+        "manzo": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "macinato", "bistecca", "hamburger", "tagliata", "fesa", "filetto", "nato"]
+        },
+        "suino": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "costine", "lonza", "arista", "salsiccia", "spalla", "pancetta", "braciola", "macelleria"]
+        },
+        "maiale": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "costine", "lonza", "arista", "salsiccia", "spalla", "pancetta", "braciola", "macelleria"]
+        },
+        "vitello": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "fesa", "bistecca", "scaloppina", "noce", "magrone", "nato"]
+        },
+        "pollo": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "petto", "cosce", "fusi", "ali", "fesa", "bocconcini", "ambrosino"]
+        },
+        "tacchino": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "petto", "fesa", "bocconcini", "fesa", "fusi"]
+        },
+        "agnello": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "sezionato", "italiano", "carne", "fresco", "cotolette", "arrosticini", "cosciotto", "spalla"]
+        },
+        "costine": {
+          "bonus": 65,
+          "ancillaries_or": ["suino", "maiale", "carne", "fresco", "italiano", "peso", "griglia"]
+        },
+        "bistecca": {
+          "bonus": 65,
+          "ancillaries_or": ["bovino", "vitello", "suino", "carne", "fresco", "italiano", "peso"]
+        },
+        "hamburger": {
+          "bonus": 65,
+          "ancillaries_or": ["bovino", "chianina", "suino", "carne", "fresco", "italiano", "peso"]
+        },
+        "salsiccia": {
+          "bonus": 65,
+          "ancillaries_or": ["suino", "fresca", "carne", "italiano", "peso", "confezione"]
+        },
+        "conservare": {
+          "bonus": 45,
+          "ancillaries_or": [
+            "frigorifero",
+            "frigo",
+            "congelatore",
+            "freezer",
+            "+4",
+            "+4°c",
+            "dopo l'apertura",
+            "consumare"
+          ]
+        },
+        "sezionato": {
+          "bonus": 65,
+          "ancillaries_or": ["macellato", "allevato", "origine", "it", "ce", "carne", "italiano"]
+        },
+        "macellato": {
+          "bonus": 65,
+          "ancillaries_or": ["allevato", "sezionato", "origine", "it", "ce", "carne", "italiano"]
+        },
+        "cottura": {
+          "bonus": 45,
+          "ancillaries_or": ["conservare", "temperatura"]
+        },
+        "stabilimento": {
+          "bonus": 65,
+          "ancillaries_or": ["it", "ce", "bollo", "sezionamento", "macello", "via", "soc"]
+        },
+        "nascita": {
+          "bonus": 65,
+          "ancillaries_or": ["allevato", "macellato", "italia", "it", "ce", "lotto", "carne"]
+        },
+        "allevato": {
+          "bonus": 65,
+          "ancillaries_or": ["nascita", "macellato", "sezionato", "origine", "it", "carne"]
+        },
+        "lotto": {
+          "bonus": 50,
+          "ancillaries_or": ["macellato", "allevato", "scadenza", "peso", "conf", "carne"]
+        },
+        "tara": {
+          "bonus": 55,
+          "ancillaries_or": ["netto", "peso", "kg", "prezzo", "eur", "totale", "banco"]
+        },
+        "netto": {
+          "bonus": 55,
+          "ancillaries_or": ["tara", "peso", "kg", "prezzo", "eur", "totale", "confezione"]
+        },
+        "kg": {
+          "bonus": 40,
+          "ancillaries_or": ["prezzo", "netto", "tara", "eur", "carne", "suino", "bovino"]
+        },
+        "macelleria": {
+          "bonus": 70,
+          "ancillaries_or": ["banco", "fresco", "reparto", "carne", "peso", "prezzo"]
+        },
+        "reparto": {
+          "bonus": 45,
+          "ancillaries_or": ["macelleria", "carne", "fresco", "peso", "prezzo", "banco"]
+        },
+        "confezionato": {
+          "bonus": 50,
+          "ancillaries_or": ["il", "da", "scadenza", "conservare", "carne", "fresco"]
+        },
+        "peso netto": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "temperatura", "conservare", "origine", "categoria", "cat", "lavare", "\\b\\d+\\s?g\\b", "kg", "zucchine", "melanzane", "pomodori", "peperoni"
+          ]
+        },
+
+        "p . netto": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "temperatura", "conservare", "origine", "categoria", "cat", "lavare", "\\b\\d+\\s?g\\b", "kg", "zucchine", "melanzane", "pomodori", "peperoni"
+          ]
+        },
+        "calibro": {
+          "bonus": 60,
+          "ancillaries_or": ["categoria", "origine", "varietà"]
+        },
+        "uva": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "bianca",
+            "nera",
+            "rossa",
+            "da tavola",
+            "senza semi",
+            "apirena",
+            "grappolo",
+            "varieta",
+            "varietà",
+            "fresca",
+            "cat",
+            "categoria",
+            "origine",
+            "kg",
+            "vaschetta",
+            "uve",
+            "viticoltura",
+            "vitivinicoltura",
+            "vinificazione",
+            "vendemmia",
+            "cantina",
+            "cantine",
+            "mosto",
+            "solfiti"
+          ]
+        },
+        "ingredienti": {
+          "bonus": 50,
+          "ancillaries_or": ["100g", "kcal", "kj", "grassi", "zuccheri", "proteine", "sale", "valori nutrizionali"]
+        },
+        "fresco": {
+          "bonus": 45,
+          "ancillaries_or": ["latte", "formaggio", "pasta", "uova", "reparto", "consumarsi", "conservare", "frigo"]
+        },
+        "tè": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "100 °c",
+            "100°c",
+            "100 ℃",
+            "100℃",
+            "acqua bollente",
+            "infusione",
+            "minuti",
+            "250 ml",
+            "200 ml",
+            "150 ml",
+            "consumo sicuro",
+            "bustina",
+            "filtrino"
+          ]
+        },
+        "infuso": {
+          "bonus": 55,
+          "ancillaries_or": [
+            "100 °c",
+            "100°c",
+            "100 ℃",
+            "100℃",
+            "acqua bollente",
+            "infusione",
+            "minuti",
+            "250 ml",
+            "200 ml",
+            "consumo sicuro"
+          ]
+        },
+        "tisana": {
+          "bonus": 55,
+          "ancillaries_or": [
+            "100 °c",
+            "100°c",
+            "100 ℃",
+            "100℃",
+            "acqua bollente",
+            "infusione",
+            "minuti",
+            "250 ml",
+            "200 ml",
+            "consumo sicuro"
+          ]
+        },
+        "olio": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "extravergine",
+            "evo",
+            "oliva",
+            "d'oliva",
+            "semi",
+            "girasole",
+            "arachidi",
+            "mais",
+            "colza",
+            "palma",
+            "sesamo",
+            "sansa",
+            "frittura",
+            "spezie"
+          ]
+        },
+        "latte": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "intero",
+            "scremato",
+            "parzialmente",
+            "fresco",
+            "uht",
+            "pastorizzato",
+            "microfiltrato",
+            "alta qualità",
+            "condensato",
+            "polvere",
+            "senza lattosio",
+            "alta digeribilità",
+            "soia",
+            "mandorla",
+            "riso",
+            "avena",
+            "cocco",
+            "nocciola",
+            "latteria",
+            "mungitura"
+          ]
+        },
+        "min": {
+          "bonus": 40,
+          "ancillaries_or": [
+            "cottura",
+            "ideale per",
+            "minestre",
+            "bollire",
+            "pronto in",
+            "tempo di"
+          ]
+        },
+        "100 g": {
+          "bonus": 45,
+          "ancillaries_or": [
+            "per",
+            "kj",
+            "kcal",
+            "valori",
+            "energia",
+            "grassi",
+            "carboidrati"
+          ]
+        },
+        "originario": {
+          "bonus": 50,
+          "ancillaries_or": [
+            "riso",
+            "chicco",
+            "chicchi",
+            "curtiriso",
+            "scotti",
+            "flora"
+          ]
+        },
+        "minestre": {
+          "bonus": 35,
+          "ancillaries_or": [
+            "cottura",
+            "ideale per",
+            "minestrone",
+            "brodo",
+            "zuppe",
+            "risotti"
+          ]
+        },
+        "caffè": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "torrefatto",
+            "macinato",
+            "miscela",
+            "arabica",
+            "robusta",
+            "moka",
+            "espresso",
+            "chicchi",
+            "solubile",
+            "tostatura",
+            "decaffeinato"
+          ]
+        }
+      },
+      "context_rules": {
+        "bevanda_alcolica": {
+          "primary": [
+            "alcol", "alcolico", "alcolica", "amaro", "birra", "brandy",
+            "champagne", "cognac", "gin", "grappa", "liqueur", "liquore",
+            "prosecco", "rum", "ron", "sidro", "spumante", "tequila",
+            "vermut", "vermouth", "vino", "vodka", "whisky", "whiskey"
+          ],
+          "ancillaries_or": [
+            "% vol", "%vol", "vol%", "vol.", "% alc", "alc.", "alcolico", "gradazione"
+          ],
+          "ignore_if": [
+            "lievito di birra",
+            "aceto di vino",
+            "aroma rum",
+            "aroma di rum",
+            "salsa al vino",
+            "cioccolatini al",
+            "cioccolatino al",
+            "praline al",
+            "bagna al",
+            "vino marsala",
+            "marsala",
+            "alcol etilico",
+            "trattato con alcol",
+            "trattato in superficie con alcol",
+            "gelato",
+            "gelato al",
+            "crema al",
+            "zabaione",
+            "zabaglione",
+            "servite con",
+            "servire con",
+            "accompagnare con",
+            "da accompagnare",
+            "abbinare con",
+            "ideale con",
+            "ottimo con",
+            "sfumare con",
+            "sfumare col",
+            "sfumare al",
+            "vino (contiene solfiti)",
+            "vino(contiene solfiti)",
+            "vino (solfiti)",
+            "marinato al vino",
+            "marinata al vino",
+            "marinatura al vino",
+            "sfumato con vino",
+            "sfumato col vino",
+            "sfumato al vino",
+            "estratto di vino",
+            "riduzione di vino",
+            "mosto di vino",
+            "condimento al vino"
+          ],
+          "bonus": 80
+        }
+      }
+    }
+  },
+  "industrial_technical_triggers": {
+    "food_indicators": [
+      "impanatura", "prefritta", "sali di fusione", "formaggini", "fuso in porzioni",
+      "porzioni da", "cioccolatini circa da", "da consumarsi previa cottura", "massa di cacao",
+      "burro di cacao", "confezione contiene", "surgelati", "categoria mercantile ortiva",
+      "germinabilità", "germonabilità", "semina in campo", "semina in serra"
+    ]
+  },
+  "contextual_matrices": [
+    {
+      "umbrella_brand": "SELEX",
+      "boosts": [
+        { "keywords": ["farina", "sale", "latte", "olio", "pelati"], "target_domain": "food", "bonus": 50 },
+        { "keywords": ["shampoo", "idratante", "bagnoschiuma", "dischetti"], "target_domain": "personal_care", "bonus": 50 }
+      ]
+    },
+    {
+      "umbrella_brand": "SELEZIONE PIÙ",
+      "boosts": [
+        { "keywords": ["gianduiotti", "pralina", "cioccolatini", "nocciole"], "target_domain": "food", "bonus": 55 }
+      ]
+    },
+    {
+      "umbrella_brand": "LUPILU",
+      "boosts": [
+        { "keywords": ["omogeneizzato", "biscottino", "polpa"], "target_domain": "food", "bonus": 45 },
+        { "keywords": ["pannolini", "salviettine", "nappy"], "target_domain": "personal_care", "bonus": 50 }
+      ]
+    }
+  ]
+}
+

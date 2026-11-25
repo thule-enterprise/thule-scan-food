@@ -1,0 +1,90 @@
+{
+  "language": "en",
+  "domain": "food",
+  "domain_logic": {
+    "food": {
+      "triggers": {
+        "preparation for safe consumption": 50
+      },
+      "conditional_triggers": {
+        "supplement": {
+          "bonus": 65,
+          "ancillaries_or": [
+            "iron", "mineral", "minerals", "vitamins",
+            "supplements", "drops", "intake", "meals"
+          ]
+        },
+        "tea": {
+          "bonus": 60,
+          "ancillaries_or": [
+            "100 °c",
+            "100°c",
+            "100 ℃",
+            "100℃",
+            "boiling water",
+            "steep",
+            "brewing",
+            "minutes",
+            "mins",
+            "250 ml",
+            "200 ml",
+            "150 ml",
+            "safe consumption",
+            "tea bag",
+            "sachet"
+          ]
+        },
+        "infusion": {
+          "bonus": 55,
+          "ancillaries_or": [
+            "100 °c",
+            "100°c",
+            "100 ℃",
+            "100℃",
+            "boiling water",
+            "steep",
+            "brewing",
+            "minutes",
+            "mins",
+            "250 ml",
+            "200 ml",
+            "safe consumption"
+          ]
+        },
+        "tisane": {
+          "bonus": 55,
+          "ancillaries_or": [
+            "100 °c",
+            "100°c",
+            "100 ℃",
+            "100℃",
+            "boiling water",
+            "steep",
+            "minutes",
+            "250 ml",
+            "safe consumption"
+          ]
+        },
+        "coffee": {
+          "bonus": 70,
+          "ancillaries_or": [
+            "roasted",
+            "beans",
+            "instant",
+            "espresso",
+            "roast",
+            "decaf"
+          ]
+        },
+        "gin": {
+          "bonus": 70,
+          "ancillaries_or": ["distilled", "dry", "juniper", "botanicals", "alc", "vol"]
+        },
+        "distilled": {
+          "bonus": 60,
+          "ancillaries_or": ["gin", "whisky", "vodka", "rum", "spirit", "alc"]
+        }
+      }
+    }
+  }
+}

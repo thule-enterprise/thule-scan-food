@@ -1,0 +1,107 @@
+{
+  "language": "hr",
+  "domain_logic": {
+    "books": {
+      "threshold": 60,
+      "triggers": {
+        "knjiga": 60,
+        "roman": 60,
+        "poglavlje": 50,
+        "nakladnik": 50,
+        "izdanje": 40,
+        "priča": 30,
+        "autora": 35,
+        "isbn": 80
+      },
+      "conditional_triggers": {}
+    },
+    "media": {
+      "threshold": 60,
+      "triggers": {
+        "glazba": 50,
+        "redatelj": 50,
+        "glumci": 40,
+        "trajanje": 40,
+        "skladatelj": 50,
+        "pjesme": 40,
+        "sadržaj": 30
+      },
+      "conditional_triggers": {}
+    },
+    "electronics": {
+      "threshold": 50,
+      "triggers": {
+        "baterija": 60,
+        "punjač": 70,
+        "kabel": 50,
+        "napajanje": 60,
+        "zaslon": 40,
+        "bežični": 50,
+        "upute za uporabu": 50
+      },
+      "conditional_triggers": {}
+    },
+    "apparel": {
+      "threshold": 55,
+      "triggers": {
+        "pamuk": 75,
+        "poliester": 60,
+        "veličina": 60,
+        "pranje na ruke": 65,
+        "ne izbijeljivati": 65
+      },
+      "conditional_triggers": {}
+    },
+    "personal_care": {
+      "threshold": 50,
+      "triggers": {
+        "maramice": 55,
+        "vlažne": 40,
+        "njegu": 35,
+        "šampon": 60,
+        "sapun": 50,
+        "krema za ruke": 60,
+        "gel za tuširanje": 60,
+        "zubna pasta": 65,
+        "flaster": 50,
+        "samo za vanjsku uporabu": 60
+      },
+      "conditional_triggers": {}
+    },
+    "home_objects": {
+      "threshold": 55,
+      "triggers": {
+        "naočale": 45,
+        "čišćenje": 40,
+        "leče": 50,
+        "tanjur": 25,
+        "deterdžent": 65,
+        "sredstvo za čišćenje": 65,
+        "vatrogasni aparat": 95,
+        "gnojivo": 90,
+        "škare za obrezivanje": 90,
+        "kuka karabiner": 90,
+        "gumena traka": 85,
+        "legura cinka": 90
+      },
+      "conditional_triggers": {
+        "kliješta": {
+          "bonus": 85,
+          "ancillaries_or": ["čelična", "prilagodljiva", "čelik"]
+        },
+          "propilen": {
+          "bonus": 80,
+          "ancillaries_or": ["kaučuk", "kaucuk", "guma", "etilen", "epdm"]
+        }
+      }
+    }
+  },
+  "contextual_matrices": [
+    {
+      "umbrella_brand": "LUPILU",
+      "boosts": [
+        { "keywords": ["pelene", "maramice"], "target_domain": "personal_care", "bonus": 50 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "domain_logic": {
+    "books": {
+      "threshold": 60,
+      "triggers": {
+        "buch": 50,
+        "buchtitel": 60,
+        "roman": 60,
+        "kapitel": 50,
+        "taschenbuch": 60,
+        "gebundene ausgabe": 65,
+        "herausgeber": 45,
+        "verlag": 50,
+        "auflage": 40,
+        "sachbuch": 55,
+        "scharfschütze": 30
+      },
+      "conditional_triggers": {}
+    },
+    "media": {
+      "threshold": 60,
+      "triggers": {
+        "konzert": 50,
+        "konzert für": 60,
+        "klarinettenkonzert": 70,
+        "orchester": 50,
+        "-dur": 40,
+        "-moll": 40,
+        "flöte": 30,
+        "harfe": 30,
+        "philharmoniker": 60,
+        "aufnahme": 40,
+        "schallplatten": 60,
+        "spieldauer": 40,
+        "regie": 50,
+        "darsteller": 50,
+        "fsk": 80,
+        "gesamtausgabe": 60
+      },
+      "conditional_triggers": {}
+    },
+    "electronics": {
+      "threshold": 50,
+      "triggers": {
+        "netzteil": 80,
+        "akku": 65,
+        "batterie": 55,
+        "ladegerät": 70,
+        "spannung": 50,
+        "kabellos": 50,
+        "bedienungsanleitung": 40,
+        "schnittstelle": 50,
+        "funk": 40,
+        "frequenz": 40
+      },
+      "conditional_triggers": {
+        "kabel": {
+          "bonus": 60,
+          "ancillaries_or": ["usb", "adapter", "anschluss", "stecker"]
+        }
+      }
+    },
+    "home_objects": {
+      "threshold": 50,
+      "triggers": {
+        "reiniger": 45,
+        "reinigungsmittel": 65,
+        "dünger": 95,
+        "pflanzendünger": 100,
+        "feuerlöscher": 95,
+        "brandschutz": 80,
+        "druckbehälter": 60,
+        "tenside": 85,
+        "anionische": 80,
+        "müllbeutel": 70,
+        "gartenschere": 90,
+        "haushaltsreiniger": 70,
+        "motorenöl": 75,
+        "karabinerhaken": 95,
+        "verschlussklammern": 85,
+        "zinklegierung": 90,
+        "gummiband": 85
+      },
+      "conditional_triggers": {
+        "schaum": {
+          "bonus": 65,
+          "ancillaries_or": ["feuerlöscher", "reiniger", "auto", "garage"]
+        },
+        "bavaria": {
+          "bonus": 65,
+          "ancillaries_or": ["made in germany"]
+        },
+        "ethylen": {
+          "bonus": 80,
+          "ancillaries_or": ["kautschuk", "gummi", "propylen", "epdm"]
+        }
+      }
+    },
+    "personal_care": {
+      "threshold": 50,
+      "triggers": {
+        "fusscreme": 60,
+        "fußcreme": 60,
+        "gesichtscreme": 60,
+        "handcreme": 60,
+        "körperlotion": 60,
+        "hautcreme": 60,
+        "beingel": 60,
+        "duschgel": 60,
+        "waschgel": 60,
+        "rasiergel": 60,
+        "intimgel": 60,
+        "reinigungsgel": 60,
+        "rosskastanie": 60,
+        "weinlaub": 60,
+        "teebaumöl": 60,
+        "zahnpasta": 65,
+        "seife": 50,
+        "pflaster": 50,
+        "nur zur äußeren anwendung": 60
+      },
+      "conditional_triggers": {}
+    }
+  }
+}

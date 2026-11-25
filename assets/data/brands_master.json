@@ -1,0 +1,152 @@
+{
+  "version": "2.0",
+  "brand_classification": {
+    "hyper_specific_food": [
+      { "name": "Friol", "aliases": ["friol.it", "frioli", "i consigli di friol"], "base_food_boost": 60 },
+      { "name": "Ferrero", "aliases": ["ferrero s.p.a.", "p.le p. ferrero"], "base_food_boost": 50 },
+      { "name": "Mulino Bianco", "aliases": ["mulinobianco", "barilla"], "base_food_boost": 50 },
+      { "name": "La Suissa", "aliases": ["la suissa s.r.l.", "suissa"], "base_food_boost": 50 },
+      { "name": "Athena", "aliases": ["athena"], "base_food_boost": 45 },
+      { "name": "Godina", "aliases": ["macelleria godina"], "base_food_boost": 45 },
+      { "name": "Milbona", "aliases": ["milbona"], "base_food_boost": 50 },
+      { "name": "Dulano", "aliases": ["dulano"], "base_food_boost": 50 },
+      { "name": "Alesto", "aliases": ["alesto"], "base_food_boost": 50 },
+      { "name": "Realvalle", "aliases": ["realvalle"], "base_food_boost": 50 },
+      { "name": "Italiamo", "aliases": ["italiamo"], "base_food_boost": 50 },
+      { "name": "Alpenspitz", "aliases": ["alpenspitz"], "base_food_boost": 50 },
+      { "name": "Tre Mulini", "aliases": ["tre mulini", "i tre mulini"], "base_food_boost": 50 },
+      { "name": "Delizie dal Sole", "aliases": ["delizie dal sole"], "base_food_boost": 50 },
+      { "name": "Land Eurospin", "aliases": ["land eurospin", "latte land", "formaggio land", "panna land", "burro land", "yogurt land", "mozzarella land"], "base_food_boost": 50 },
+      { "name": "Dolciando", "aliases": ["dolciando", "dolciando & dolciando"], "base_food_boost": 50 },
+      { "name": "Don Jerez", "aliases": ["don jerez"], "base_food_boost": 50 },
+      { "name": "Amo Essere", "aliases": ["amo essere", "amo essere bio", "amo essere eccellente", "amo essere senza glutine"], "base_food_boost": 50 },
+      { "name": "Fior di Natura", "aliases": ["fior di natura"], "base_food_boost": 50 },
+      { "name": "YOGI TEA", "aliases": ["yogitea.com"], "base_food_boost": 50 }
+    ],
+    "hyper_specific_exclusions": [
+      { "name": "Cien", "aliases": ["cien"], "target_domain": "personal_care", "boost": 50, "food_penalty": -30 },
+      { "name": "Nivea", "aliases": ["nivea visage", "nivea body", "nivea q10", "nivea"], "target_domain": "personal_care", "boost": 50, "food_penalty": -30 },
+      { "name": "W5", "aliases": ["w5 detergenti"], "target_domain": "home_objects", "boost": 50, "food_penalty": -40 },
+      { "name": "Silvercrest", "aliases": ["silvercrest"], "target_domain": "electronics", "boost": 60, "food_penalty": -50 },
+      { "name": "Parkside", "aliases": ["parkside"], "target_domain": "home_objects", "boost": 60, "food_penalty": -50 },
+      { "name": "Crivit", "aliases": ["crivit"], "target_domain": "apparel", "boost": 50, "food_penalty": -50 },
+      { "name": "Balea", "aliases": ["balea"], "target_domain": "personal_care", "boost": 50, "food_penalty": -30 },
+      { "name": "Dexal", "aliases": ["dexal"], "target_domain": "home_objects", "boost": 50, "food_penalty": -40 },
+      { "name": "Fior di Magnolia", "aliases": ["fior di magnolia"], "target_domain": "personal_care", "boost": 50, "food_penalty": -30 },
+      { "name": "Radames", "aliases": ["radames"], "target_domain": "home_objects", "boost": 50, "food_penalty": -40 },
+      { "name": "Soft", "aliases": ["soft eurospin"], "target_domain": "home_objects", "boost": 40, "food_penalty": -30 },
+      { "name": "Bossini", "aliases": ["bossini", "bossini s.p.a."], "target_domain": "home_objects", "boost": 40, "food_penalty": -30 },
+      { "name": "Emi Style", "aliases": ["emi style", "emistyle", "Veneto Home"], "target_domain": "home_objects", "boost": 40, "food_penalty": -30 },
+      { "name": "Enerspin", "aliases": ["enerspin"], "target_domain": "electronics", "boost": 50, "food_penalty": -50 },
+      {
+        "name": "Tognana",
+        "aliases": [
+          "tognana",
+          "tognana porcellane",
+          "tognana italia",
+          "tognana professional",
+          "tognana sphera",
+          "tognana urban",
+          "andrea fontebasso",
+          "fontebasso 1760",
+          "fontebasso"
+        ],
+        "target_domain": "home_objects",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Castrol",
+        "aliases": [
+          "castrol",
+          "castrol edge",
+          "castrol magnatec",
+          "castrol gtx",
+          "findcaroil.com"
+        ],
+        "target_domain": "home_objects",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Apple Inc.",
+        "aliases": [
+          "apple inc",
+          "apple inc.",
+          "designed by apple in california",
+          "designed by apple",
+          "apple computer"
+        ],
+        "target_domain": "electronics",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "BlackBerry Limited",
+        "aliases": [
+          "blackberry limited",
+          "blackberry key2",
+          "blackberry keyone",
+          "blackberry bold",
+          "blackberry passport",
+          "research in motion"
+        ],
+        "target_domain": "electronics",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Rizzoli",
+        "aliases": ["rizzoli", "rizzoli editore", "rcs libri", "rizzoli illustrati"],
+        "target_domain": "books",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Mondadori",
+        "aliases": ["mondadori", "arnoldo mondadori editore", "mondadori electa", "mondadori store"],
+        "target_domain": "books",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Giunti Editore",
+        "aliases": ["giunti", "giunti editore"],
+        "target_domain": "books",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Feltrinelli",
+        "aliases": ["feltrinelli", "giangiacomo feltrinelli editore"],
+        "target_domain": "books",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "Einaudi",
+        "aliases": ["einaudi", "einaudi editore", "giulio einaudi editore"],
+        "target_domain": "books",
+        "boost": 60,
+        "food_penalty": -50
+      },
+      {
+        "name": "De Agostini",
+        "aliases": ["de agostini", "deagostini", "de agostini libri"],
+        "target_domain": "books",
+        "boost": 60,
+        "food_penalty": -50
+      }
+    ],
+    "umbrella_brands": [
+      { "name": "Selex", "aliases": ["selex", "vivi bene", "natura chiama"], "base_neutral_score": 10 },
+      { "name": "Selezione Più", "aliases": ["selezione piu", "selezione più", "il zone piu"], "base_neutral_score": 15 },
+      { "name": "Coop", "aliases": ["origine coop", "coop italia"], "base_neutral_score": 10 },
+      { "name": "Conad", "aliases": ["conad", "sapori e dintorni"], "base_neutral_score": 10 },
+      { "name": "Famila", "aliases": ["famila", "famila gorizia"], "base_neutral_score": 10 },
+      { "name": "Ja!", "aliases": ["ja!", "ja"], "base_neutral_score": 10 },
+      { "name": "Lupilu", "aliases": ["lupilu"], "base_neutral_score": 15 },
+      { "name": "Eurospin", "aliases": ["eurospin", "eurospin italia", "eurospin italia s.p.a."], "base_neutral_score": 10 }
+    ]
+  }
+}

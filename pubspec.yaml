@@ -1,0 +1,62 @@
+name: thule_scan_food
+description: "Thule Scan: Food."
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2 # Specificata per evitare 'any' e stabilizzare la gestione date/numeri
+  shared_core:
+    path: ../shared_core
+  shared_preferences: ^2.5.4
+  string_similarity: ^2.0.0
+  flutter_markdown: ^0.7.6+1
+
+  # AI & Rete
+  google_generative_ai: ^0.4.0
+  http: ^1.2.0
+  url_launcher: ^6.3.2
+  openfoodfacts: ^3.30.2
+
+  # Immagini & Files
+  image_picker: ^1.2.1
+  image_cropper: ^11.0.0
+  file_picker: ^8.3.7
+  path_provider: ^2.1.5
+  image: ^4.2.0
+
+  # --- DATABASE RELAZIONALE (L3) ---
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  sqlite3: ^3.3.0
+  path: ^1.9.0
+
+  # --- VISIONE E FOTOCAMERA (L1/L2) ---
+  camera: ^0.12.0
+  google_mlkit_text_recognition: ^0.13.1
+  google_mlkit_barcode_scanning: ^0.12.1
+
+  # Cassaforte per API Key
+  flutter_secure_storage: ^9.2.4
+
+  windows_ocr_plugin:
+    path: ../shared_core/windows_ocr_plugin
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/data/
+    - assets/help/
+
+
