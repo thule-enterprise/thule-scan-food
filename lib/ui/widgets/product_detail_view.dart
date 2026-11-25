@@ -45,18 +45,14 @@ class ProductDetailView extends StatelessWidget {
 
     switch (domain.toLowerCase()) {
       case 'electronics':
-      case 'tech':
+
         return l10n.scanResultElectronics;
       case 'home_objects':
-      case 'home':
-      case 'kitchenware':
         return l10n.scanResultNonFoodProduct;
       case 'personal_care':
-      case 'cosmetics':
-      case 'hygiene':
         return l10n.scanResultCosmetics;
       case 'medicine':
-      case 'drug':
+
         return l10n.scanResultMedicine;
       default:
         return l10n.scanResultUnrecognized;
