@@ -185,12 +185,16 @@ void main() async {
     _initDatabase(),
   ]);
 
-  OpenFoodAPIConfiguration.userAgent = UserAgent(
-    name: 'Food assistant',
-    version: '0.1-alpha',
-    system: Platform.isWindows ? 'Windows-MiniPC-Testing' : 'Linux-Kubuntu-Testing',
-    comment: 'AI-Powered Nutritional Project. Development phase. Repo not available for now.',
-  );
+OpenFoodAPIConfiguration.userAgent = UserAgent(
+  name: 'Thule Scan: Food',
+  version: '0.1.0',
+  system: Platform.isWindows
+      ? 'Windows'
+      : Platform.isAndroid
+          ? 'Android'
+          : 'Linux',
+  comment: 'Open-source food label analyzer (GNU GPLv3) - https://github.com/thule-enterprise/thule-scan-food',
+);
 
   OpenFoodAPIConfiguration.globalCountry = OpenFoodFactsCountry.ITALY;
   OpenFoodAPIConfiguration.globalLanguages = [OpenFoodFactsLanguage.ITALIAN];

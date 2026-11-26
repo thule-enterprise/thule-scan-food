@@ -44,6 +44,19 @@ For food products, the application prioritizes using the extracted barcode to qu
 * Learn more about the project on the [official Open Food Facts website](https://world.openfoodfacts.org/).
 * *Support the community:* Since OFF relies on volunteers and donations, if you value this integration we encourage you to consider donating to Open Food Facts.
 
+## Recommended AI Vision Models (Optional)
+
+The application follows a **local-first** approach: deterministic local OCR and dictionary heuristics handle standard labels at zero cost and without sending data to external servers. When a product is not found in the Open Food Facts database, the app can only provide raw data. At that point, a full analysis can only be carried out by an AI model.
+
+Using Vision/LLM models via your own API key (for example Google Gemini or OpenRouter) is completely optional and intended for difficult images, complex layouts, or deeper ingredient analysis.
+
+In the API provider configuration, you can choose the model based on your needs:
+
+- **Gemini 3.9 Flash** or equivalents on OpenRouter offer great text reading and structured ingredient recognition with low latency and minimal cost. When available, the free usage tier via Google APIs allows you to get excellent results.
+- **Claude Sonnet 5.5** or **GPT-6 Astra Pro** via OpenRouter handle low-contrast photos, curved surfaces, and dense nutrition tables better. However, the cost of **GPT-6 Astra Pro** is noticeably higher.
+
+> **Note:** Model names, availability, and pricing change frequently. Always verify current model IDs and token costs in your chosen provider's dashboard before setting a default model. The app includes a cost estimate that is still very experimental, so an accurate evaluation should be made by checking the data on the Google Gemini and OpenRouter websites.
+
 ## 📄 License
 
 This project is licensed under the **GNU General Public License v3.0 (GPLv3)**, with an additional permission under **Section 7** allowing linking, combination, and distribution with **Google ML Kit** and its associated runtime libraries and models (which remain governed by Google's proprietary license terms). See the [LICENSE](LICENSE) file for the full license text and exception terms. Third-party dependencies and open datasets retain their respective licenses.

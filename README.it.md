@@ -43,6 +43,19 @@ Per i prodotti alimentari, l'applicazione sfrutta prioritariamente il codice a b
 * Puoi scoprire di più sul loro progetto sul [sito ufficiale di Open Food Facts](https://it.openfoodfacts.org/).
 * *Sostieni la community:* Poiché OFF vive grazie al lavoro di volontari e donazioni, se apprezzi questa integrazione ti invitiamo a effettuare una donazione a Open Food Facts.
 
+## Modelli AI Vision consigliati (Opzionali)
+
+L'applicazione adotta un approccio **local-first**: l'OCR locale deterministico e le euristiche basate sui dizionari gestiscono le etichette standard a costo zero e senza inviare dati a server esterni. Quando il prodotto non viene trovato nel database di Open Food Facts, l'app può fornire solo dati grezzi. A quel punto, un'analisi completa può essere condotta solo da un modello AI.
+
+L'uso di modelli Vision/LLM tramite chiave API personale (ad esempio Google Gemini o OpenRouter) è del tutto facoltativo ed è pensato per immagini difficili, impaginazioni complesse o analisi più approfondite degli ingredienti.
+
+Nella configurazione del provider API puoi scegliere il modello in base alle tue esigenze:
+
+* **Gemini 3.9 Flash** (o equivalenti su OpenRouter) offrono un'ottima lettura del testo e un buon riconoscimento strutturato degli ingredienti con bassa latenza e costi minimi. Quando funziona, il piano gratuito di utilizzo tramite le API di Google permette di ottenere eccellenti risultati.
+* **Claude Sonnet 5.5** o **GPT-6 Astra Pro** (tramite OpenRouter) gestiscono meglio foto poco contrastate, superfici curve e tabelle nutrizionali dense. Tuttavia, il costo di **GPT-6 Astra Pro** è notevolmente più elevato.
+
+> **Nota:** Nomi, disponibilità e tariffe dei modelli cambiano con frequenza. Verifica sempre gli identificativi aggiornati e i costi per token nella console del provider scelto prima di impostare un modello predefinito. L'app include una stima dei costi che è ancora molto sperimentale perciò una valutazione precisa va effettuata consultando i dati sui siti di Google Gemini e OpenRouter.
+
 ## 📄 Licenza
 
 Questo progetto è rilasciato sotto **GNU General Public License v3.0 (GPLv3)**, con un permesso aggiuntivo ai sensi della **Sezione 7** che autorizza il collegamento, la combinazione e la distribuzione con **Google ML Kit** e le relative librerie runtime e modelli (che restano soggetti ai termini di licenza proprietari di Google). Consulta il file [LICENSE](LICENSE) per il testo completo della licenza e i termini dell'eccezione. Le dipendenze di terze parti e i dataset aperti mantengono le rispettive licenze.
