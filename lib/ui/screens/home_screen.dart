@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_core/services/secure_storage_service.dart';
 import 'package:shared_core/services/app_preferences_service.dart';
@@ -65,6 +66,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Map<String, dynamic>? _analysisResult;
 
   String _activeModelId = 'gemini:gemini_default';
+  String _appVersion = '';
 
   final SensorService _sensorService = SensorService();
   final OffService _offService = OffService();
@@ -73,6 +75,15 @@ class _HomeScreenState extends State<HomeScreen> {
   void initState() {
     super.initState();
     _initializeScreenState();
+    _loadAppVersion();
+  }
+
+  Future<void> _loadAppVersion() async {
+    final info = await PackageInfo.fromPlatform();
+    if (!mounted) return;
+    setState(() {
+      _appVersion = info.version;
+    });
   }
 
   Future<void> _initializeScreenState() async {
@@ -603,7 +614,9 @@ void _openHelp() {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.appTitle),
+        title: Text(
+          _appVersion.isEmpty ? l10n.appTitle : '${l10n.appTitle} v$_appVersion',
+        ),
         actions: [
           IconButton(
             icon: const Icon(Icons.help_outline),
@@ -737,6 +750,9 @@ void _openHelp() {
           break;
         case 'media':
           displayData['verdetto'] = l10n.scanResultMedia;
+          break;
+        case 'apparel':
+          displayData['verdetto'] = l10n.scanResultApparel;
           break;
         case 'others':
           displayData['verdetto'] = l10n.scanResultOthers;

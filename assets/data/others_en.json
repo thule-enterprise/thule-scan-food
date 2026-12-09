@@ -737,6 +737,10 @@
         "ethylene": {
           "bonus": 80,
           "ancillaries_or": ["rubber", "propylene", "epdm"]
+        },
+        "seed": {
+          "bonus": 60,
+          "ancillaries_or": ["soil", "depth", "germination", "spacing", "germination", "outdoor", "indoor", "spacing"]
         }
       }
     },
@@ -767,7 +771,7 @@
         },
         "inci": {
           "bonus": 60,
-          "ancillaries_or": ["aqua", "parfum", "glycerin", "palmitic acid", "stearate", "limonene", "linalool"]
+          "ancillaries_or": ["aqua", "parfum", "glycerin", "palmitic acid", "stearate", "limonene", "linalool", "phenoxyethanol", "panthenol", "allantoin", "ethylhexylglycerin"]
         },
         "milk": {
           "bonus": 65,

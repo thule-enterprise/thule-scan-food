@@ -1,0 +1,13 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "dll",
+      "exe": "",
+      "project": "CMakeLists.txt",
+      "projectTarget": "file_selector_windows_plugin.dll (plugins\\file_selector_windows\\file_selector_windows_plugin.dll)",
+      "name": "file_selector_windows_plugin.dll (plugins\\file_selector_windows\\file_selector_windows_plugin.dll)"
+    }
+  ]
+}

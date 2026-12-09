@@ -13,7 +13,7 @@ import 'package:shared_core/services/config_service.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  String systemLanguage = 'it';
+  String systemLanguage = 'en';
 
 // --- 1. BOOT CUMULATIVO MULTILINGUA (FASE 1) ---
   final Map<String, Map<String, int>> cumulativeDomainLogic = {};

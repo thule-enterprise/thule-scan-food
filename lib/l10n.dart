@@ -85,10 +85,11 @@ class L10n {
       'brandLabelOcr': 'Label Brand',
       "errorAi": "AI Analysis Error",
       'alcoholScoreNote': ' [Note: evaluation recalibrated for alcoholic beverage]',
-      'scanResultNonFoodProduct': 'Non-food product. This item belongs to the home and kitchenware category.',
+      'scanResultNonFoodProduct': 'Non-food product. This item belongs to the home, kitchenware, garden, and personal vehicles category.',
       'scanResultCosmetics': 'Attention: This product appears to be a cosmetic or personal care item.',
       'scanResultBooks': 'Attention: This product appears to be a book.',
       'scanResultMedia': 'Attention: This appears to be an audio-video product.',
+      'scanResultApparel': 'Attention: This appears to be an apparel product.',
       'scanResultOthers': 'Attention: This product does not fall into any of the recognized categories.',
       'scanResultMedicine': 'Warning: Medicine detected. Consult a physician or the leaflet. Do not take without medical supervision.',
       'scanResultUnrecognized': 'Insufficient or unrecognized text for accurate local classification.',
@@ -251,10 +252,11 @@ Respond strictly in English, avoiding any line breaks inside the string values o
       'brandLabelOcr': 'Marca da Etichetta',
       "errorAi": "Errore durante l'analisi AI",
       'alcoholScoreNote': ' [Nota: valutazione ricalibrata per bevanda alcolica]',
-      'scanResultNonFoodProduct': 'Prodotto non alimentare. Questo articolo appartiene alla categoria oggettistica per la casa e cucina.',
+      'scanResultNonFoodProduct': 'Prodotto non alimentare. Questo articolo appartiene alla categoria oggettistica per la casa, cucina, giardino e veicoli personali.',
       'scanResultCosmetics': 'Attenzione: questo prodotto sembra essere un cosmetico o un articolo per la cura della persona.',
       'scanResultBooks': 'Attenzione: questo prodotto sembra essere un libro.',
       'scanResultMedia': 'Attenzione: questo sembra essere un prodotto audiovideo.',
+      'scanResultApparel': 'Attenzione: questo sembra essere un prodotto di abbigliamento.',
       'scanResultOthers': 'Attenzione: questo prodotto non rientra in nessuna delle categorie riconosciute.',
       'scanResultMedicine': 'ATTENZIONE: MEDICINALE. Consultare il medico o il foglietto illustrativo. Non assumere senza supervisione medica.',
       'scanResultUnrecognized': 'Testo insufficiente o non riconosciuto per una classificazione locale accurata.',
@@ -426,6 +428,7 @@ Rispondi rigorosamente in lingua Italiana, evitando qualsiasi interruzione di ri
   String get scanResultCosmetics => _get('scanResultCosmetics');
   String get scanResultBooks => _get('scanResultBooks');
   String get scanResultMedia => _get('scanResultMedia');
+  String get scanResultApparel => _get('scanResultApparel');
   String get scanResultOthers => _get('scanResultOthers');
   String get scanResultMedicine => _get('scanResultMedicine');
   String get scanResultUnrecognized => _get('scanResultUnrecognized');

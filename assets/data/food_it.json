@@ -273,7 +273,7 @@
         },
         "lotto": {
           "bonus": 50,
-          "ancillaries_or": ["macellato", "allevato", "scadenza", "peso", "conf", "carne"]
+          "ancillaries_or": ["macellato", "allevato", "conf", "carne", "kcal", "grassi", "carboidrati", "proteine"]
         },
         "tara": {
           "bonus": 55,
@@ -297,7 +297,7 @@
         },
         "confezionato": {
           "bonus": 50,
-          "ancillaries_or": ["il", "da", "scadenza", "conservare", "carne", "fresco"]
+          "ancillaries_or": ["conservare", "carne", "fresco"]
         },
         "peso netto": {
           "bonus": 65,

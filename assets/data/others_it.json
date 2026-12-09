@@ -433,9 +433,6 @@
         "germinabilità": 50,
         "varietà vigorosa": 30,
         "foglie bollose": 30,
-        "sementi ortive": 60,
-        "semina in campo": 60,
-        "semina in serra": 60,
         "vernice": 85,
         "bomboletta": 70,
         "alchidica": 95,
@@ -625,6 +622,30 @@
         "etilene": {
           "bonus": 80,
           "ancillaries_or": ["gomma", "propilene", "epdm"]
+        },
+        "semina": {
+          "bonus": 60,
+          "ancillaries_or": ["terreno", "vaso", "profondità", "in campo", "in serra"]
+        },
+        "sementi": {
+          "bonus": 60,
+          "ancillaries_or": ["terreno", "vaso", "profondità", "in campo", "in serra", "ortive"]
+        },
+        "coltivazione": {
+          "bonus": 60,
+          "ancillaries_or": ["suolo", "sole", "ombra", "irrigazione", "rustico", "perenne"]
+        },
+        "coltivare": {
+          "bonus": 60,
+          "ancillaries_or": ["suolo", "sole", "ombra", "irrigazione", "rustico", "perenne"]
+        },
+        "pianta": {
+          "bonus": 60,
+          "ancillaries_or": ["vaso", "foglie", "fiori", "radici", "esposizione", "annaffiare"]
+        },
+        "piante": {
+          "bonus": 60,
+          "ancillaries_or": ["vaso", "foglie", "fiori", "radici", "esposizione", "annaffiare"]
         }
       }
     },

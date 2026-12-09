@@ -99,4 +99,4 @@ If the analysis returns incomplete data:
 3. Verify that your API key is correctly saved in the Settings page.
 
 To report issues or provide feedback:
-* Visit the support page or check our [GitHub Repository](https://github.com/tuo-account/tuo-repo).
+* Check our [GitHub Repository](https://github.com/thule-enterprise/thule-scan-food).

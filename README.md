@@ -50,7 +50,7 @@ The application follows a **local-first** approach: deterministic local OCR and 
 
 Using Vision/LLM models via your own API key (for example Google Gemini or OpenRouter) is completely optional and intended for difficult images, complex layouts, or deeper ingredient analysis.
 
-In the API provider configuration, you can choose the model based on your needs:
+In the API provider configuration, you can choose the model based on your needs. Different models can provide significantly different answers for a number of reasons. As a consequence, a model may make errors in its analyses, which should therefore not be regarded as certainties. The tests revealed that the best results in food product analyses are obtained from the following models:
 
 - **Gemini 3.9 Flash** or equivalents on OpenRouter offer great text reading and structured ingredient recognition with low latency and minimal cost. When available, the free usage tier via Google APIs allows you to get excellent results.
 - **Claude Sonnet 5.5** or **GPT-6 Astra Pro** via OpenRouter handle low-contrast photos, curved surfaces, and dense nutrition tables better. However, the cost of **GPT-6 Astra Pro** is noticeably higher.

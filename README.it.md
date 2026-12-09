@@ -49,7 +49,7 @@ L'applicazione adotta un approccio **local-first**: l'OCR locale deterministico 
 
 L'uso di modelli Vision/LLM tramite chiave API personale (ad esempio Google Gemini o OpenRouter) è del tutto facoltativo ed è pensato per immagini difficili, impaginazioni complesse o analisi più approfondite degli ingredienti.
 
-Nella configurazione del provider API puoi scegliere il modello in base alle tue esigenze:
+Nella configurazione del provider API puoi scegliere il modello in base alle tue esigenze. Modelli diversi possono fornire risposte diverse in modo significativo per una serie di motivi. Di conseguenza, un modello può commettere errori nelle analisi, le quali non vanno considerate come certezze. I test hanno rivelato che le risposte migliori nelle analisi di prodotti alimentari arrivano da questi modelli:
 
 * **Gemini 3.9 Flash** (o equivalenti su OpenRouter) offrono un'ottima lettura del testo e un buon riconoscimento strutturato degli ingredienti con bassa latenza e costi minimi. Quando funziona, il piano gratuito di utilizzo tramite le API di Google permette di ottenere eccellenti risultati.
 * **Claude Sonnet 5.5** o **GPT-6 Astra Pro** (tramite OpenRouter) gestiscono meglio foto poco contrastate, superfici curve e tabelle nutrizionali dense. Tuttavia, il costo di **GPT-6 Astra Pro** è notevolmente più elevato.
@@ -64,8 +64,8 @@ Questo progetto è rilasciato sotto **GNU General Public License v3.0 (GPLv3)**,
 
 L'ecosistema del software è suddiviso in repository distinti gestiti sotto la stessa organizzazione per garantire modularità e manutenibilità:
 
-* **`thule/shared-core`:** Il repository indipendente che racchiude il "cervello" condiviso della suite (i servizi OCR, la ricostruzione spaziale, i correttori ortografici JSON e il plugin nativo `windows_ocr_plugin` in C++).
-* **`thule/food-analyzer` (o `thule/thule-scan-food`):** Il repository dell'applicazione principale che contiene l'interfaccia utente Flutter, la grafica e le logiche specifiche del dominio alimentare.
+* **`thule-enterprise/shared-core`:** Il repository indipendente che racchiude il "cervello" condiviso della suite (i servizi OCR, la ricostruzione spaziale, i correttori ortografici JSON e il plugin nativo `windows_ocr_plugin` in C++).
+* **`thule-enterprise/thule-scan-food`:** Il repository dell'applicazione principale che contiene l'interfaccia utente Flutter, la grafica e le logiche specifiche del dominio alimentare.
 
 Nel file `pubspec.yaml` dell'applicazione, lo Shared Core viene richiamato come dipendenza (tramite percorso locale in fase di sviluppo o direttamente tramite Git in produzione):
 

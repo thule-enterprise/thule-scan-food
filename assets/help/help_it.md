@@ -101,4 +101,4 @@ Se l'analisi restituisce dati incompleti:
 3. Controlla che la chiave API sia inserita correttamente nelle Impostazioni.
 
 Per segnalare anomalie o inviare feedback sul funzionamento:
-* Visita la pagina di supporto o il [Repository GitHub](https://github.com/tuo-account/tuo-repo).
+* Visita il [Repository GitHub](https://github.com/thule-enterprise/thule-scan-food).
